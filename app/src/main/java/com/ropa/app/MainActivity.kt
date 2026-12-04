@@ -3,6 +3,8 @@ package com.ropa.app
 import android.os.Bundle
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.NavHostFragment
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -46,8 +48,19 @@ class MainActivity : AppCompatActivity() {
 
         val navHost =
             supportFragmentManager.findFragmentById(R.id.nav_host) as NavHostFragment
+        val navHostView = findViewById<android.view.View>(R.id.nav_host)
         val navController = navHost.navController
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_nav)
+        ViewCompat.setOnApplyWindowInsetsListener(navHostView) { v, insets ->
+            val topBars = insets.getInsets(
+                WindowInsetsCompat.Type.statusBars() or WindowInsetsCompat.Type.displayCutout(),
+            )
+            val bottomBars = insets.getInsets(WindowInsetsCompat.Type.navigationBars())
+            val bottomPadding =
+                if (bottomNav.visibility == android.view.View.VISIBLE) 0 else bottomBars.bottom
+            v.setPadding(topBars.left, topBars.top, topBars.right, bottomPadding)
+            insets
+        }
         var syncingSelection = false
         var destListener: androidx.navigation.NavController.OnDestinationChangedListener? = null
 
@@ -64,22 +77,10 @@ class MainActivity : AppCompatActivity() {
             activeGraphId = graphId
             navController.setGraph(graphId)
 
-            // Ask once, after a role graph is attached (never on the auth graph).
-            if (graphId != R.navigation.nav_graph_auth && !consentPromptShown) {
-                consentPromptShown = true
-                lifecycleScope.launch {
-                    if (!consentRepository.hasAnswered.first()) {
-                        ConsentDialogFragment().show(
-                            supportFragmentManager,
-                            ConsentDialogFragment.TAG,
-                        )
-                    }
-                }
-            }
-
             val tabs = TABS[graphId]
             if (tabs != null) {
                 bottomNav.visibility = android.view.View.VISIBLE
+                ViewCompat.requestApplyInsets(navHostView)
                 bottomNav.menu.clear()
                 bottomNav.inflateMenu(tabs.menuRes)
                 bottomNav.setOnItemSelectedListener { item ->
@@ -104,6 +105,7 @@ class MainActivity : AppCompatActivity() {
                         val isTab = tabs.ids.contains(destination.id)
                         bottomNav.visibility =
                             if (isTab) android.view.View.VISIBLE else android.view.View.GONE
+                        ViewCompat.requestApplyInsets(navHostView)
                         if (isTab && bottomNav.selectedItemId != destination.id) {
                             syncingSelection = true
                             bottomNav.selectedItemId = destination.id
@@ -117,6 +119,7 @@ class MainActivity : AppCompatActivity() {
                 destListener = null
                 bottomNav.visibility = android.view.View.GONE
                 bottomNav.setOnItemSelectedListener(null)
+                ViewCompat.requestApplyInsets(navHostView)
             }
         }
     }
@@ -132,7 +135,7 @@ class MainActivity : AppCompatActivity() {
             R.navigation.nav_graph_admin to Tabs(
                 R.menu.menu_admin,
                 listOf(
-                    R.id.admin_dashboard, R.id.admin_discover, R.id.admin_notifications,
+                    R.id.admin_dashboard, R.id.admin_discover,
                     R.id.admin_wallet, R.id.admin_account,
                 ),
             ),

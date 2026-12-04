@@ -10,10 +10,6 @@
         android:icon="@drawable/icon_tag"
         android:title="@string/nav_discover" />
     <item
-        android:id="@+id/admin_notifications"
-        android:icon="@drawable/icon_bell"
-        android:title="@string/nav_notifications" />
-    <item
         android:id="@+id/admin_wallet"
         android:icon="@drawable/icon_cash"
         android:title="@string/nav_wallet" />

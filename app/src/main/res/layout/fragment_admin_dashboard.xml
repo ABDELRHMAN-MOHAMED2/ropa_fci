@@ -22,7 +22,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="@dimen/app_bar_height"
-                android:background="@drawable/bg_app_bar"
+                android:background="@color/brand_primary"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
                 android:paddingStart="@dimen/screen_gutter"
@@ -39,7 +39,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:textAppearance="@style/TextAppearance.Ropa.BodyS"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="@color/text_on_primary"
                         tools:text="Hello, Ahmed" />
 
                     <TextView
@@ -47,7 +47,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:textAppearance="@style/TextAppearance.Ropa.H3"
-                        android:textColor="@color/text_primary"
+                        android:textColor="@color/text_on_primary"
                         tools:text="نُور ستوديو" />
                 </LinearLayout>
 
@@ -58,7 +58,8 @@
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/nav_notifications"
                     android:padding="@dimen/space_10"
-                    android:src="@drawable/icon_bell" />
+                    android:src="@drawable/icon_bell"
+                    app:tint="@color/text_on_primary" />
             </LinearLayout>
 
             <LinearLayout
@@ -214,77 +215,101 @@
                     android:textAppearance="@style/TextAppearance.Ropa.H4"
                     android:textColor="@color/text_primary" />
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_products"
-                    style="@style/Widget.Ropa.Button.Secondary"
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/space_12"
-                    android:minHeight="@dimen/button_height_m"
-                    android:text="@string/admin_products"
-                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
-                    app:icon="@drawable/icon_tag"
-                    app:iconGravity="textStart" />
+                    android:orientation="horizontal">
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_orders"
-                    style="@style/Widget.Ropa.Button.Secondary"
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_products"
+                        style="@style/Widget.Ropa.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/space_8"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/button_height_m"
+                        android:text="@string/admin_products"
+                        android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                        app:icon="@drawable/icon_tag"
+                        app:iconGravity="textStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_orders"
+                        style="@style/Widget.Ropa.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/button_height_m"
+                        android:text="@string/nav_orders"
+                        android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                        app:icon="@drawable/icon_package"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
+
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/space_8"
-                    android:minHeight="@dimen/button_height_m"
-                    android:text="@string/nav_orders"
-                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
-                    app:icon="@drawable/icon_package"
-                    app:iconGravity="textStart" />
+                    android:orientation="horizontal">
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_analysis"
-                    style="@style/Widget.Ropa.Button.Secondary"
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_analysis"
+                        style="@style/Widget.Ropa.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/space_8"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/button_height_m"
+                        android:text="@string/admin_analysis"
+                        android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                        app:icon="@drawable/icon_grid"
+                        app:iconGravity="textStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_requests"
+                        style="@style/Widget.Ropa.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/button_height_m"
+                        android:text="@string/nav_requests"
+                        android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                        app:icon="@drawable/icon_plus"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
+
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/space_8"
-                    android:minHeight="@dimen/button_height_m"
-                    android:text="@string/admin_analysis"
-                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
-                    app:icon="@drawable/icon_grid"
-                    app:iconGravity="textStart" />
+                    android:orientation="horizontal">
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_requests"
-                    style="@style/Widget.Ropa.Button.Secondary"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/space_8"
-                    android:minHeight="@dimen/button_height_m"
-                    android:text="@string/nav_requests"
-                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
-                    app:icon="@drawable/icon_plus"
-                    app:iconGravity="textStart" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_size_guide"
+                        style="@style/Widget.Ropa.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="@dimen/space_8"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/button_height_m"
+                        android:text="@string/admin_size_guide"
+                        android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                        app:icon="@drawable/icon_info"
+                        app:iconGravity="textStart" />
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_size_guide"
-                    style="@style/Widget.Ropa.Button.Secondary"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/space_8"
-                    android:minHeight="@dimen/button_height_m"
-                    android:text="@string/admin_size_guide"
-                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
-                    app:icon="@drawable/icon_info"
-                    app:iconGravity="textStart" />
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_returns"
-                    style="@style/Widget.Ropa.Button.Secondary"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="@dimen/space_8"
-                    android:minHeight="@dimen/button_height_m"
-                    android:text="@string/admin_exchanges"
-                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
-                    app:icon="@drawable/icon_truck"
-                    app:iconGravity="textStart" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_returns"
+                        style="@style/Widget.Ropa.Button.Secondary"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:minHeight="@dimen/button_height_m"
+                        android:text="@string/admin_exchanges"
+                        android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                        app:icon="@drawable/icon_truck"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
             </LinearLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

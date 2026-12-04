@@ -82,13 +82,7 @@ class AdminDashboardViewModel @Inject constructor(
     val events = _events.asSharedFlow()
 
     init {
-        viewModelScope.launch {
-            val session = authRepository.session.first()
-            val brandId = session?.brandId
-                ?: catalogRepository.observeBrands().first().firstOrNull()?.id.orEmpty()
-            _brandId.value = brandId
-            _userName.value = session?.name.orEmpty()
-        }
+        loadBrand(forceRefresh = false)
 
         viewModelScope.launch {
             combine(
@@ -140,6 +134,20 @@ class AdminDashboardViewModel @Inject constructor(
 
     fun retry() {
         _state.update { it.copy(ui = UiState.Loading) }
+        loadBrand(forceRefresh = true)
+    }
+
+    private fun loadBrand(forceRefresh: Boolean) {
+        viewModelScope.launch {
+            if (forceRefresh || catalogRepository.observeBrands().first().isEmpty()) {
+                catalogRepository.refresh()
+            }
+            val session = authRepository.session.first()
+            val brandId = session?.brandId?.takeIf { it.isNotBlank() }
+                ?: catalogRepository.observeBrands().first().firstOrNull()?.id.orEmpty()
+            _brandId.value = brandId
+            _userName.value = session?.name.orEmpty()
+        }
     }
 
     private companion object {

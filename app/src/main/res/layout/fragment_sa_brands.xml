@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Super Admin brands directory (flows 47:1131 / 35:6456). -->
 <com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/stateful"
     android:layout_width="match_parent"
@@ -28,7 +29,7 @@
                 android:layout_weight="1"
                 android:text="@string/sa_brands_directory"
                 android:textAppearance="@style/TextAppearance.Ropa.H3"
-                android:textColor="@color/text_primary" />
+                android:textColor="@color/text_on_primary" />
 
             <ImageButton
                 android:id="@+id/btn_requests"
@@ -37,7 +38,8 @@
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/sa_requests_title"
                 android:padding="@dimen/space_10"
-                android:src="@drawable/icon_check_circle" />
+                android:src="@drawable/icon_check_circle" 
+        app:tint="@color/text_on_primary" />
 
             <ImageButton
                 android:id="@+id/btn_add"
@@ -46,7 +48,8 @@
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/sa_add_brand"
                 android:padding="@dimen/space_10"
-                android:src="@drawable/icon_plus" />
+                android:src="@drawable/icon_plus" 
+        app:tint="@color/text_on_primary" />
         </LinearLayout>
 
         <androidx.recyclerview.widget.RecyclerView

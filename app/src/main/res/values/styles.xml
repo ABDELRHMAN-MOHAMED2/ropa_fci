@@ -338,14 +338,16 @@
     <style name="Widget.Ropa.Card" parent="Widget.Material3.CardView.Filled">
         <item name="cardBackgroundColor">@color/bg_surface</item>
         <item name="cardCornerRadius">@dimen/radius_md</item>
-        <item name="cardElevation">@dimen/elevation_sm</item>
+        <item name="cardElevation">1dp</item>
+        <item name="android:outlineSpotShadowColor">#1A000000</item>
+        <item name="android:outlineAmbientShadowColor">#0D000000</item>
         <item name="strokeColor">@color/cream_200</item>
         <item name="strokeWidth">@dimen/stroke_1</item>
         <item name="rippleColor">@color/plum_100</item>
     </style>
 
     <style name="Widget.Ropa.Card.Raised" parent="Widget.Ropa.Card">
-        <item name="cardElevation">@dimen/elevation_md</item>
+        <item name="cardElevation">2dp</item>
     </style>
 
     <!-- ============ NAVIGATION ============ -->
@@ -356,8 +358,13 @@
         <item name="itemTextColor">@color/nav_item_tint</item>
         <item name="itemTextAppearanceActive">@style/TextAppearance.Ropa.LabelS</item>
         <item name="itemTextAppearanceInactive">@style/TextAppearance.Ropa.LabelS</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Ropa.BottomNav.ActiveIndicator</item>
         <item name="itemIconSize">@dimen/icon_24</item>
         <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Ropa.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/cream_200</item>
     </style>
 
     <style name="Widget.Ropa.Toolbar" parent="Widget.Material3.Toolbar">

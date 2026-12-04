@@ -30,7 +30,8 @@
                 android:adjustViewBounds="true"
                 android:contentDescription="@string/app_name"
                 android:importantForAccessibility="yes"
-                android:src="@drawable/logo_horizontal" />
+                android:src="@drawable/logo_horizontal" 
+        app:tint="@color/text_on_primary" />
 
             <Space
                 android:layout_width="0dp"
@@ -48,7 +49,8 @@
                     android:layout_height="@dimen/icon_24"
                     android:layout_gravity="center"
                     android:contentDescription="@string/nav_cart"
-                    android:src="@drawable/icon_cart" />
+                    android:src="@drawable/icon_cart" 
+        app:tint="@color/text_on_primary" />
 
                 <View
                     android:id="@+id/cart_dot"
@@ -70,7 +72,8 @@
                 android:contentDescription="@string/home_notifications"
                 android:padding="@dimen/space_10"
                 android:scaleType="fitCenter"
-                android:src="@drawable/icon_bell" />
+                android:src="@drawable/icon_bell" 
+        app:tint="@color/text_on_primary" />
         </LinearLayout>
 
         <View

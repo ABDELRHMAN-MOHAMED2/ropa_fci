@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Admin product editor (flows 13:4069 / 14:4531): publish or request. -->
 <com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/stateful"
     android:layout_width="match_parent"
@@ -28,7 +29,7 @@
                 android:layout_weight="1"
                 android:text="@string/admin_product_editor_new"
                 android:textAppearance="@style/TextAppearance.Ropa.H3"
-                android:textColor="@color/text_primary" />
+                android:textColor="@color/text_on_primary" />
 
             <ImageButton
                 android:id="@+id/btn_back"
@@ -37,7 +38,8 @@
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/action_back"
                 android:padding="@dimen/space_10"
-                android:src="@drawable/icon_arrow_left" />
+                android:src="@drawable/icon_arrow_left" 
+        app:tint="@color/text_on_primary" />
         </LinearLayout>
 
         <View

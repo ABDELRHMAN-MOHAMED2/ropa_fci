@@ -35,7 +35,7 @@
                     android:layout_height="wrap_content"
                     android:text="@string/brand_title"
                     android:textAppearance="@style/TextAppearance.Ropa.H3"
-                    android:textColor="@color/text_primary" />
+                    android:textColor="@color/text_on_primary" />
 
                 <Space
                     android:layout_width="0dp"
@@ -49,7 +49,8 @@
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/action_back"
                     android:padding="@dimen/space_10"
-                    android:src="@drawable/icon_arrow_left" />
+                    android:src="@drawable/icon_arrow_left" 
+        app:tint="@color/text_on_primary" />
             </LinearLayout>
 
             <!-- Cover -->

@@ -34,7 +34,7 @@
                     android:layout_weight="1"
                     android:text="@string/sa_dashboard_overview"
                     android:textAppearance="@style/TextAppearance.Ropa.H3"
-                    android:textColor="@color/text_primary" />
+                    android:textColor="@color/text_on_primary" />
 
                 <ImageButton
                     android:id="@+id/btn_alerts"
@@ -43,7 +43,8 @@
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/nav_notifications"
                     android:padding="@dimen/space_10"
-                    android:src="@drawable/icon_bell" />
+                    android:src="@drawable/icon_bell" 
+        app:tint="@color/text_on_primary" />
             </LinearLayout>
 
             <LinearLayout

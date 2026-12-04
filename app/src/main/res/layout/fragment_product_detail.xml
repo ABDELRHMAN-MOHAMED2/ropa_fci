@@ -31,7 +31,8 @@
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/product_share"
                 android:padding="@dimen/space_10"
-                android:src="@drawable/icon_share" />
+                android:src="@drawable/icon_share" 
+        app:tint="@color/text_on_primary" />
 
             <Space
                 android:layout_width="0dp"
@@ -45,7 +46,8 @@
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/action_back"
                 android:padding="@dimen/space_10"
-                android:src="@drawable/icon_arrow_left" />
+                android:src="@drawable/icon_arrow_left" 
+        app:tint="@color/text_on_primary" />
         </LinearLayout>
 
         <androidx.core.widget.NestedScrollView

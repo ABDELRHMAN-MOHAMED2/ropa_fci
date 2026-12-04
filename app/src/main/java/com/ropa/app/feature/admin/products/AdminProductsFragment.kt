@@ -77,6 +77,9 @@ class AdminProductsFragment : Fragment() {
 
     private fun render(state: AdminProductsViewModel.State) {
         val binding = _binding ?: return
+        val addVisibility = if (state.pendingOnly) View.VISIBLE else View.GONE
+        binding.btnAdd.visibility = addVisibility
+        binding.btnEmptyAction.visibility = addVisibility
         val loading = state.ui is UiState.Loading
         val error = (state.ui as? UiState.Error)?.message
         binding.stateful.render(loading = loading, error = error, onRetry = viewModel::retry)

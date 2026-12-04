@@ -39,6 +39,7 @@ class AdminAccountFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        binding.stateful.showContent()
         binding.rowBrand.setOnClickListener { viewModel.onBrandClick() }
         binding.rowPolicies.setOnClickListener { viewModel.onPoliciesClick() }
         binding.rowSizeGuide.setOnClickListener { viewModel.onSizeGuideClick() }
@@ -82,8 +83,8 @@ class AdminAccountFragment : Fragment() {
         binding.textName.text = session?.name.orEmpty().ifBlank { getString(R.string.role_admin) }
         binding.textEmail.text = session?.email.orEmpty()
         binding.textAvatar.text = session?.name?.trim()?.take(1)?.uppercase() ?: "R"
-        binding.textBrand.text = session?.brandId.orEmpty().ifBlank {
-            getString(R.string.admin_my_brand)
+        binding.textBrand.text = state.brandName.ifBlank {
+            state.brandId.ifBlank { getString(R.string.admin_my_brand) }
         }
         binding.textQuota.text = getString(
             R.string.account_ai_quota,

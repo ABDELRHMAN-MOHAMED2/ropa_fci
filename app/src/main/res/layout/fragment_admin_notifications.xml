@@ -27,7 +27,7 @@
                 android:layout_weight="1"
                 android:text="@string/nav_notifications"
                 android:textAppearance="@style/TextAppearance.Ropa.H3"
-                android:textColor="@color/text_primary" />
+                android:textColor="@color/text_on_primary" />
         </LinearLayout>
 
         <androidx.recyclerview.widget.RecyclerView

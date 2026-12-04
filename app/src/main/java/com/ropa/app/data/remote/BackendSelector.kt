@@ -48,4 +48,7 @@ class BackendSelector @Inject constructor(
 
     override suspend fun fetchRole(userId: String, accessToken: String): Role =
         delegate.fetchRole(userId, accessToken)
+
+    override suspend fun fetchBrandId(userId: String, accessToken: String): String? =
+        delegate.fetchBrandId(userId, accessToken)
 }

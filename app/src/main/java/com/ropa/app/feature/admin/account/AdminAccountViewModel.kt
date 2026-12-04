@@ -6,28 +6,36 @@ import com.ropa.app.core.util.AppResult
 import com.ropa.app.core.util.UiMessage
 import com.ropa.app.data.repository.AiQuotaRepository
 import com.ropa.app.data.repository.AuthRepository
+import com.ropa.app.data.repository.CatalogRepository
 import com.ropa.app.data.repository.StyleProfile
 import com.ropa.app.data.repository.StyleProfileRepository
 import com.ropa.app.data.session.UserSession
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 /** Admin account (flow 18:5122). */
+@OptIn(ExperimentalCoroutinesApi::class)
 @HiltViewModel
 class AdminAccountViewModel @Inject constructor(
     private val authRepository: AuthRepository,
     private val aiQuotaRepository: AiQuotaRepository,
     private val styleProfileRepository: StyleProfileRepository,
+    private val catalogRepository: CatalogRepository,
 ) : ViewModel() {
 
     data class State(
         val session: UserSession? = null,
+        val brandId: String = "",
+        val brandName: String = "",
         val usedAttempts: Int = 0,
         val maxAttempts: Int = 3,
         val deleting: Boolean = false,
@@ -50,8 +58,27 @@ class AdminAccountViewModel @Inject constructor(
 
     init {
         viewModelScope.launch {
-            authRepository.session.collect { session ->
-                _state.update { it.copy(session = session) }
+            if (catalogRepository.observeBrands().first().isEmpty()) {
+                catalogRepository.refresh()
+            }
+        }
+        viewModelScope.launch {
+            combine(
+                authRepository.session,
+                catalogRepository.observeBrands(),
+            ) { session, brands ->
+                val resolvedId = session?.brandId?.takeIf { it.isNotBlank() }
+                    ?: brands.firstOrNull()?.id.orEmpty()
+                val resolvedName = brands.firstOrNull { it.id == resolvedId }?.name.orEmpty()
+                Triple(session, resolvedId, resolvedName)
+            }.collect { (session, resolvedId, resolvedName) ->
+                _state.update {
+                    it.copy(
+                        session = session,
+                        brandId = resolvedId,
+                        brandName = resolvedName,
+                    )
+                }
             }
         }
         viewModelScope.launch {
@@ -62,7 +89,7 @@ class AdminAccountViewModel @Inject constructor(
     }
 
     fun onBrandClick() {
-        val brandId = _state.value.session?.brandId ?: return
+        val brandId = _state.value.brandId.takeIf { it.isNotBlank() } ?: return
         _events.tryEmit(Event.OpenBrand(brandId))
     }
 

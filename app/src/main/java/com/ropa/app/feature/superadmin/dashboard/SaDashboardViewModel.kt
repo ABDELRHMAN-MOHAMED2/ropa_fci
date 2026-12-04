@@ -15,6 +15,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import javax.inject.Inject
@@ -55,6 +56,11 @@ class SaDashboardViewModel @Inject constructor(
 
     init {
         viewModelScope.launch {
+            if (catalogRepository.observeBrands().first().isEmpty()) {
+                catalogRepository.refresh()
+            }
+        }
+        viewModelScope.launch {
             combine(
                 catalogRepository.observeBrands(),
                 orderRepository.observeOrders(),
@@ -86,5 +92,6 @@ class SaDashboardViewModel @Inject constructor(
 
     fun retry() {
         _state.update { it.copy(ui = com.ropa.app.core.util.UiState.Loading) }
+        viewModelScope.launch { catalogRepository.refresh() }
     }
 }

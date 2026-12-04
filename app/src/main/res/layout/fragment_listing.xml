@@ -30,7 +30,7 @@
                 android:layout_height="wrap_content"
                 android:text="@string/listing_title"
                 android:textAppearance="@style/TextAppearance.Ropa.H3"
-                android:textColor="@color/text_primary" />
+                android:textColor="@color/text_on_primary" />
 
             <Space
                 android:layout_width="0dp"
@@ -48,7 +48,8 @@
                     android:layout_height="@dimen/icon_24"
                     android:layout_gravity="center"
                     android:contentDescription="@string/nav_cart"
-                    android:src="@drawable/icon_cart" />
+                    android:src="@drawable/icon_cart" 
+        app:tint="@color/text_on_primary" />
             </FrameLayout>
         </LinearLayout>
 

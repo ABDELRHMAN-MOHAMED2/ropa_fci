@@ -28,7 +28,7 @@
                 android:layout_weight="1"
                 android:text="@string/sa_orders_global"
                 android:textAppearance="@style/TextAppearance.Ropa.H3"
-                android:textColor="@color/text_primary" />
+                android:textColor="@color/text_on_primary" />
         </LinearLayout>
 
         <HorizontalScrollView
