@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Super Admin dashboard (flow 35:6784): platform KPIs + governance entries. -->
+<com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/stateful"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_default">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/space_24">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/app_bar_height"
+                android:background="@drawable/bg_app_bar"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingEnd="@dimen/space_8">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/sa_dashboard_overview"
+                    android:textAppearance="@style/TextAppearance.Ropa.H3"
+                    android:textColor="@color/text_primary" />
+
+                <ImageButton
+                    android:id="@+id/btn_alerts"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/nav_notifications"
+                    android:padding="@dimen/space_10"
+                    android:src="@drawable/icon_bell" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingTop="@dimen/space_16"
+                android:paddingEnd="@dimen/screen_gutter">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        style="@style/Widget.Ropa.Card.Raised"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/space_8"
+                        android:layout_weight="1">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="@dimen/space_12">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/sa_kpi_gmv"
+                                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                                android:textColor="@color/text_secondary" />
+                            <TextView
+                                android:id="@+id/text_gmv"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_4"
+                                android:textAppearance="@style/TextAppearance.Ropa.H4"
+                                android:textColor="@color/text_primary"
+                                tools:text="EGP 12,500.00" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        style="@style/Widget.Ropa.Card.Raised"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="@dimen/space_12">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/sa_kpi_profit"
+                                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                                android:textColor="@color/text_secondary" />
+                            <TextView
+                                android:id="@+id/text_profit"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_4"
+                                android:textAppearance="@style/TextAppearance.Ropa.H4"
+                                android:textColor="@color/text_primary"
+                                tools:text="EGP 1,250.00" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        style="@style/Widget.Ropa.Card.Raised"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/space_8"
+                        android:layout_weight="1">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="@dimen/space_12">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/sa_kpi_brands"
+                                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                                android:textColor="@color/text_secondary" />
+                            <TextView
+                                android:id="@+id/text_brands"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_4"
+                                android:textAppearance="@style/TextAppearance.Ropa.H4"
+                                android:textColor="@color/text_primary"
+                                tools:text="4 active · 1 pending" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        style="@style/Widget.Ropa.Card.Raised"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="@dimen/space_12">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/sa_kpi_ai"
+                                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                                android:textColor="@color/text_secondary" />
+                            <TextView
+                                android:id="@+id/text_ai"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/space_4"
+                                android:textAppearance="@style/TextAppearance.Ropa.H4"
+                                android:textColor="@color/text_primary"
+                                tools:text="3 attempts" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_24"
+                    android:text="@string/sa_manage_brands"
+                    android:textAppearance="@style/TextAppearance.Ropa.H4"
+                    android:textColor="@color/text_primary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_brands"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_brands_directory"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_tag"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_requests"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_manage_requests"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_check_circle"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_orders"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_manage_orders"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_package"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_finance"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_manage_finance"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_cash"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_catalog"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_manage_catalog"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_grid"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_ai"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_manage_ai"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_sparkle"
+                    app:iconGravity="textStart" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_settings"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/sa_manage_settings"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM"
+                    app:icon="@drawable/icon_settings"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ropa.app.core.ui.StatefulLayout>

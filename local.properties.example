@@ -1,0 +1,18 @@
+# local.properties — machine specific, never committed.
+# SDK location
+sdk.dir=D:/androidSDK/Sdk
+
+# ---------------------------------------------------------------------------
+# Backend (optional). Leave empty -> the app runs on its BUILT-IN FAKE backend
+# with zero paid services (see README.md).
+# ---------------------------------------------------------------------------
+supabase.url=
+supabase.anonKey=
+supabase.aiProxyUrl=
+
+# Clarity (free) project id, optional.
+clarity.projectId=
+
+# Firebase Analytics only compiles/initialises when BOTH are set:
+#   firebase.enabled=true  AND  google-services.json present in app/
+firebase.enabled=false

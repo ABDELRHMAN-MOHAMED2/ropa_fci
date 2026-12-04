@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brand-owner tabs (flows board 13:3899). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/admin_dashboard"
+        android:icon="@drawable/icon_grid"
+        android:title="@string/nav_dashboard" />
+    <item
+        android:id="@+id/admin_discover"
+        android:icon="@drawable/icon_tag"
+        android:title="@string/nav_discover" />
+    <item
+        android:id="@+id/admin_notifications"
+        android:icon="@drawable/icon_bell"
+        android:title="@string/nav_notifications" />
+    <item
+        android:id="@+id/admin_wallet"
+        android:icon="@drawable/icon_cash"
+        android:title="@string/nav_wallet" />
+    <item
+        android:id="@+id/admin_account"
+        android:icon="@drawable/icon_user"
+        android:title="@string/nav_account" />
+</menu>

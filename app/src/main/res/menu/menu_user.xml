@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- User bottom navigation: 5 tabs (flows board 0-1 -> Main Flow 1:965).
+     Item ids MUST equal the nav-graph destination ids. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home"
+        android:icon="@drawable/icon_home"
+        android:title="@string/nav_home" />
+
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/icon_search"
+        android:title="@string/nav_search" />
+
+    <item
+        android:id="@+id/cart"
+        android:icon="@drawable/icon_cart"
+        android:title="@string/nav_cart" />
+
+    <item
+        android:id="@+id/favorites"
+        android:icon="@drawable/icon_heart"
+        android:title="@string/nav_favorites" />
+
+    <item
+        android:id="@+id/account"
+        android:icon="@drawable/icon_user"
+        android:title="@string/nav_account" />
+
+</menu>

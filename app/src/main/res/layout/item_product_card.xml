@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Product card (Figma: Article - Product Card, Home 185:1317 / Listing / Favorites).
+     One component, reused by Home, Listing, Favorites and "More from this brand". -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_root"
+    style="@style/Widget.Ropa.Card.Raised"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_10">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/image_frame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_image_placeholder">
+
+            <ImageView
+                android:id="@+id/image_product"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/space_24"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icon_tag"
+                app:layout_constraintDimensionRatio="3:4"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/space_8"
+                android:background="@drawable/bg_badge_plum"
+                android:paddingStart="@dimen/space_8"
+                android:paddingTop="@dimen/space_2"
+                android:paddingEnd="@dimen/space_8"
+                android:paddingBottom="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.Ropa.LabelS"
+                android:textColor="@color/text_on_primary"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="خصم" />
+
+            <ImageButton
+                android:id="@+id/btn_favorite"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_margin="@dimen/space_6"
+                android:background="@drawable/bg_icon_circle"
+                android:contentDescription="@string/product_save"
+                android:padding="@dimen/space_7"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icon_heart"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/text_brand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_10"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Ropa.LabelS"
+            android:textColor="@color/text_secondary"
+            tools:text="نُور ستوديو" />
+
+        <TextView
+            android:id="@+id/text_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:minLines="2"
+            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+            android:textColor="@color/text_primary"
+            tools:text="قميص كتان واسع" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/text_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                android:textColor="@color/text_secondary"
+                tools:text="4.8 (32)" />
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginStart="@dimen/space_4"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/icon_star" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/text_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Ropa.LabelL"
+                android:textColor="@color/text_primary"
+                tools:text="EGP 899.00" />
+
+            <TextView
+                android:id="@+id/text_old_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_6"
+                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                android:textColor="@color/text_secondary"
+                android:visibility="gone"
+                tools:text="1,099.00"
+                tools:visibility="visible" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

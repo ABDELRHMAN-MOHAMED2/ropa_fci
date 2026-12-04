@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cairo (Arabic) - static instances generated from the OFL variable font. -->
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <font
+        android:font="@font/cairo_regular"
+        android:fontStyle="normal"
+        android:fontWeight="400"
+        app:font="@font/cairo_regular" />
+
+    <font
+        android:font="@font/cairo_medium"
+        android:fontStyle="normal"
+        android:fontWeight="500"
+        app:font="@font/cairo_medium" />
+
+    <font
+        android:font="@font/cairo_semibold"
+        android:fontStyle="normal"
+        android:fontWeight="600"
+        app:font="@font/cairo_semibold" />
+
+    <font
+        android:font="@font/cairo_bold"
+        android:fontStyle="normal"
+        android:fontWeight="700"
+        app:font="@font/cairo_bold" />
+
+</font-family>

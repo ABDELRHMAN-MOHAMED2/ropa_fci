@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ==================================================================
+  Ropa theme (LIGHT ONLY - the Figma system defines no dark collection).
+  Every colour comes from colors.xml, mirroring Figma semantic tokens
+  (Foundations node 4:2 -> "Section Semantic - Light mode").
+  ================================================================== -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Ropa" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorPrimaryContainer">@color/plum_50</item>
+        <item name="colorOnPrimaryContainer">@color/plum_900</item>
+        <item name="colorPrimaryFixedDim">@color/plum_200</item>
+
+        <!-- Secondary / tertiary kept neutral: the brand has one accent -->
+        <item name="colorSecondary">@color/neutral_600</item>
+        <item name="colorOnSecondary">@color/neutral_0</item>
+        <item name="colorTertiary">@color/cream_500</item>
+        <item name="colorOnTertiary">@color/neutral_0</item>
+
+        <!-- Surfaces -->
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceContainer">@color/bg_surface</item>
+        <item name="colorSurfaceContainerLow">@color/bg_default</item>
+        <item name="colorSurfaceContainerHigh">@color/bg_subtle</item>
+        <item name="colorSurfaceContainerHighest">@color/cream_200</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        <!-- Feedback -->
+        <item name="colorError">@color/feedback_error_text</item>
+        <item name="colorOnError">@color/neutral_0</item>
+        <item name="colorErrorContainer">@color/feedback_error_bg</item>
+        <item name="colorOnErrorContainer">@color/feedback_error_text</item>
+
+        <!-- Outlines -->
+        <item name="colorOutline">@color/border_default</item>
+        <item name="colorOutlineVariant">@color/cream_200</item>
+
+        <!-- Typography -->
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Ropa.H1</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Ropa.H2</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Ropa.H3</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Ropa.H4</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Ropa.LabelL</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Ropa.LabelM</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Ropa.BodyL</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Ropa.BodyM</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Ropa.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Ropa.ButtonM</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Ropa.LabelM</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Ropa.Overline</item>
+
+        <!-- Ripple -->
+        <item name="colorControlHighlight">@color/plum_200</item>
+
+        <!-- Window -->
+        <item name="android:colorBackground">@color/bg_default</item>
+        <item name="android:windowBackground">@color/bg_default</item>
+        <item name="android:statusBarColor">@color/bg_default</item>
+        <item name="android:navigationBarColor">@color/bg_default</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActivityTransitions">true</item>
+
+        <!-- Components -->
+        <item name="bottomNavigationStyle">@style/Widget.Ropa.BottomNav</item>
+        <item name="textInputStyle">@style/Widget.Ropa.TextInputLayout</item>
+        <item name="materialButtonStyle">@style/Widget.Ropa.Button.Primary</item>
+        <item name="materialCardViewStyle">@style/Widget.Ropa.Card</item>
+        <item name="chipStyle">@style/Widget.Ropa.Chip</item>
+        <item name="android:alertDialogTheme">@style/Theme.Ropa.Dialog</item>
+    </style>
+
+    <!-- Splash: cream window with a plum strip, shown until first frame. -->
+    <style name="Theme.Ropa.Splash" parent="Theme.Ropa">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+    </style>
+
+    <!-- Modal dialogs reuse the same tokens. -->
+    <style name="Theme.Ropa.Dialog" parent="Theme.Material3.Light.Dialog">
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="shapeAppearanceCornerLarge">@style/Shape.Ropa.Lg</item>
+    </style>
+
+</resources>

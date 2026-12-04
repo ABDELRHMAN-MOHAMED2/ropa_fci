@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Search / listing (Figma 185:1402): app bar, search, chip row + filter
+     button, sort row and the vertical product list. -->
+<com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/stateful"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_default">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- App bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/app_bar_height"
+            android:background="@drawable/bg_app_bar"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/screen_gutter"
+            android:paddingEnd="@dimen/screen_gutter">
+
+            <TextView
+                android:id="@+id/text_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/listing_title"
+                android:textAppearance="@style/TextAppearance.Ropa.H3"
+                android:textColor="@color/text_primary" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <FrameLayout
+                android:id="@+id/btn_cart"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_24"
+                    android:layout_height="@dimen/icon_24"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/nav_cart"
+                    android:src="@drawable/icon_cart" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@drawable/bg_divider" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_gutter"
+            android:paddingTop="@dimen/space_12"
+            android:paddingEnd="@dimen/screen_gutter">
+
+            <!-- Search field -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/search_bar_height"
+                android:background="@drawable/bg_search_field">
+
+                <EditText
+                    android:id="@+id/input_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@null"
+                    android:gravity="center_vertical"
+                    android:hint="@string/search_hint"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:paddingStart="@dimen/space_16"
+                    android:paddingEnd="@dimen/space_48"
+                    android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_disabled" />
+
+                <ImageView
+                    android:layout_width="@dimen/icon_20"
+                    android:layout_height="@dimen/icon_20"
+                    android:layout_gravity="center_vertical|end"
+                    android:layout_marginEnd="@dimen/space_16"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/icon_search" />
+            </FrameLayout>
+
+            <!-- Chip row + plum filter button -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <HorizontalScrollView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:scrollbars="none">
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:id="@+id/chip_group"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:chipSpacingHorizontal="@dimen/space_8"
+                        app:singleSelection="true">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chip_all"
+                            style="@style/Widget.Ropa.Chip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:tag=""
+                            android:text="@string/filter_all" />
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chip_clothing"
+                            style="@style/Widget.Ropa.Chip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:tag="clothing"
+                            android:text="@string/home_cat_clothing" />
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/chip_care"
+                            style="@style/Widget.Ropa.Chip"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:tag="care"
+                            android:text="@string/home_cat_care" />
+                    </com.google.android.material.chip.ChipGroup>
+                </HorizontalScrollView>
+
+                <FrameLayout
+                    android:id="@+id/btn_filter"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="@dimen/space_8"
+                    android:background="@drawable/bg_filter_circle">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_20"
+                        android:layout_height="@dimen/icon_20"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/filter_title"
+                        android:src="@drawable/icon_filter"
+                        app:tint="@color/text_on_primary" />
+
+                    <TextView
+                        android:id="@+id/filter_count"
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_gravity="top|end"
+                        android:background="@drawable/bg_dot_plum"
+                        android:gravity="center"
+                        android:textAppearance="@style/TextAppearance.Ropa.LabelS"
+                        android:textColor="@color/text_on_primary"
+                        android:visibility="gone"
+                        tools:text="2"
+                        tools:visibility="visible" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- Sort + results row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/text_results"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Ropa.BodyS"
+                    android:textColor="@color/text_secondary"
+                    tools:text="14 products" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_sort"
+                    style="@style/Widget.Ropa.Button.Ghost"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:minHeight="44dp"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonS"
+                    app:icon="@drawable/icon_chevron_down"
+                    app:iconGravity="textEnd"
+                    app:iconSize="@dimen/icon_16"
+                    tools:text="Sort: Newest" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_products"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:paddingBottom="@dimen/space_24"
+                tools:itemCount="6"
+                tools:listitem="@layout/item_product_row" />
+        </LinearLayout>
+    </LinearLayout>
+</com.ropa.app.core.ui.StatefulLayout>

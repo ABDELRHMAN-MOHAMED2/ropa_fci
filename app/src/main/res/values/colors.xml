@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ropa color tokens - 1:1 mirror of Figma "Foundations" (node 4:2).
+  Raw primitives are the only source of colour; semantic tokens alias them.
+  Sage is DECORATION ONLY - never use for text, links, icons or key actions.
+  Design system defines LIGHT MODE ONLY (Changelog 4:8 - open item: dark mode).
+-->
+<resources>
+
+    <!-- ===================== PRIMITIVES ===================== -->
+
+    <!-- Plum (anchor 600 = #572C43) -->
+    <color name="plum_50">#F8F1F5</color>
+    <color name="plum_100">#EEDCE7</color>
+    <color name="plum_200">#DDBFCF</color>
+    <color name="plum_300">#C69DB0</color>
+    <color name="plum_400">#A96E89</color>
+    <color name="plum_500">#7A4A63</color>
+    <color name="plum_600">#572C43</color>
+    <color name="plum_700">#4A2338</color>
+    <color name="plum_800">#3D1D2E</color>
+    <color name="plum_900">#2B1420</color>
+
+    <!-- Cream (anchor 100 = #F4EEE7) -->
+    <color name="cream_50">#FBF8F5</color>
+    <color name="cream_100">#F4EEE7</color>
+    <color name="cream_200">#EAE2D8</color>
+    <color name="cream_300">#D6CBBE</color>
+    <color name="cream_400">#B0A392</color>
+    <color name="cream_500">#8C7F70</color>
+
+    <!-- Sage - DECORATION ONLY -->
+    <color name="sage_50">#F6F9EE</color>
+    <color name="sage_100">#E9F1D8</color>
+    <color name="sage_200">#C7DA96</color>
+    <color name="sage_300">#AFC578</color>
+    <color name="sage_400">#93AE59</color>
+    <color name="sage_500">#78913F</color>
+    <color name="sage_600">#5C7030</color>
+
+    <!-- Neutral (warm gray, white + black) -->
+    <color name="neutral_0">#FFFFFF</color>
+    <color name="neutral_50">#FBF9F7</color>
+    <color name="neutral_100">#F1EDE8</color>
+    <color name="neutral_200">#E2DCD4</color>
+    <color name="neutral_300">#C9C1B8</color>
+    <color name="neutral_400">#A39A90</color>
+    <color name="neutral_500">#7A716A</color>
+    <color name="neutral_600">#56504B</color>
+    <color name="neutral_700">#3A3633</color>
+    <color name="neutral_800">#262321</color>
+    <color name="neutral_900">#14120F</color>
+    <color name="neutral_1000">#000000</color>
+
+    <!-- Feedback (muted, palette-harmonized) -->
+    <color name="feedback_success">#47603A</color>
+    <color name="feedback_success_subtle">#EEF4E4</color>
+    <color name="feedback_success_border">#B7CCA0</color>
+    <color name="feedback_warning">#8A6420</color>
+    <color name="feedback_warning_subtle">#F7EEDC</color>
+    <color name="feedback_warning_border">#D9C48F</color>
+    <color name="feedback_error">#9E3A3A</color>
+    <color name="feedback_error_subtle">#F7E9E5</color>
+    <color name="feedback_error_border">#DDB5AB</color>
+    <color name="feedback_info">#3E5E76</color>
+    <color name="feedback_info_subtle">#E9F0F4</color>
+    <color name="feedback_info_border">#B4CBD9</color>
+
+    <!-- ===================== SEMANTIC (light) ===================== -->
+
+    <color name="bg_default">#F4EEE7</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_subtle">#EAE2D8</color>
+    <color name="bg_inverse">#3D1D2E</color>
+
+    <color name="text_primary">#572C43</color>
+    <color name="text_secondary">#56504B</color>
+    <color name="text_disabled">#A39A90</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <color name="brand_primary">#572C43</color>
+    <color name="brand_primary_hover">#4A2338</color>
+    <color name="brand_primary_pressed">#3D1D2E</color>
+
+    <color name="border_default">#C9C1B8</color>
+    <color name="border_strong">#7A716A</color>
+    <color name="focus_ring">#572C43</color>
+    <color name="accent_decor">#C7DA96</color>
+
+    <color name="feedback_error_bg">#F7E9E5</color>
+    <color name="feedback_error_text">#9E3A3A</color>
+    <color name="feedback_error_stroke">#DDB5AB</color>
+    <color name="feedback_success_bg">#EEF4E4</color>
+    <color name="feedback_success_text">#47603A</color>
+    <color name="feedback_success_stroke">#B7CCA0</color>
+    <color name="feedback_warning_bg">#F7EEDC</color>
+    <color name="feedback_warning_text">#8A6420</color>
+    <color name="feedback_warning_stroke">#D9C48F</color>
+    <color name="feedback_info_bg">#E9F0F4</color>
+    <color name="feedback_info_text">#3E5E76</color>
+    <color name="feedback_info_stroke">#B4CBD9</color>
+
+    <!-- Shadow tint used by elevation overlays (#3D1C2E) -->
+    <color name="shadow_tint">#3D1C2E</color>
+
+    <!-- Scrim for modal overlays -->
+    <color name="scrim">#3D1D2E99</color>
+
+
+    <!-- ============ Phase 2 ============ -->
+    <color name="bg_app_bar">#F2F4EEE7</color>
+    <color name="border_soft">#99C9C1B8</color>
+    <color name="success_bg">#EEF4E4</color>
+    <color name="success_border">#B7CCA0</color>
+    <color name="status_shipped_bg">#E9F0F4</color>
+    <color name="status_shipped_border">#B4CBD9</color>
+    <color name="status_shipped_text">#3E5E76</color>
+    <color name="status_delivered_bg">#EEF4E4</color>
+    <color name="status_delivered_border">#B7CCA0</color>
+    <color name="status_delivered_text">#47603A</color>
+    <color name="status_canceled_bg">#F7E9E5</color>
+    <color name="status_canceled_border">#DDB5AB</color>
+    <color name="status_canceled_text">#9E3A3A</color>
+    <color name="danger_bg">#F7E9E5</color>
+    <color name="danger_border">#DDB5AB</color>
+    <color name="danger_text">#9E3A3A</color>
+    <color name="limit_icon_bg">#F7EEDC</color>
+    <color name="limit_icon_border">#D9C48F</color>
+</resources>

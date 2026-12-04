@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup rules: nothing sensitive is backed up (session lives in app-private
+     DataStore and is excluded below). -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

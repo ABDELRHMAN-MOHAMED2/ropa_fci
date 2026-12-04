@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- eye off - Figma Icon component (node 27:85), 24px grid, 2px stroke. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4 4L20 20"
+        android:fillColor="#00000000"
+        android:strokeColor="#572C43"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10 5.2C10.6571 5.05886 11.328 4.99178 12 5C18 5 21.5 11.4 21.5 11.4C20.7071 12.8469 19.6951 14.1625 18.5 15.3M6.6 7.2C4.98604 8.3352 3.59599 9.75916 2.5 11.4C2.5 11.4 6 17.8 12 17.8C13.2761 17.7987 14.5373 17.526 15.7 17"
+        android:fillColor="#00000000"
+        android:strokeColor="#572C43"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,29 @@
+# Build
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Secrets - NEVER commit these
+local.properties
+app/google-services.json
+app/src/main/java/com/ropa/app/core/config/Secrets.kt
+*.keystore
+*.jks
+
+# Supabase local dev
+supabase/.temp/
+supabase/.branches/
+# Real seed (contains credentials) - only the .example template is committed
+supabase/seed.sql
+supabase/*.local.sql
+
+# Logs
+*.log

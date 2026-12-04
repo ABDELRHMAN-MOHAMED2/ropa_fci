@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ropa strings - Arabic (RTL primary language of the design). -->
+<resources>
+
+    <string name="app_name">روبا</string>
+    <string name="app_tagline">براندات مصرية مجهولة، كلها في مكان واحد</string>
+
+    <!-- ============ إجراءات عامة ============ -->
+    <string name="action_ok">تم</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_next">التالي</string>
+    <string name="action_done">تم</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_see_all">عرض الكل</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_logout">تسجيل الخروج</string>
+
+    <!-- ============ الحالات ============ -->
+    <string name="state_loading">جارٍ التحميل…</string>
+    <string name="state_error_title">حدث خطأ ما</string>
+    <string name="state_error_desc">تحقق من اتصالك بالإنترنت ثم حاول مرة أخرى.</string>
+    <string name="state_empty_title">لا يوجد شيء هنا بعد</string>
+    <string name="state_empty_desc">العناصر التي تضيفها ستظهر هنا.</string>
+    <string name="state_offline">أنت غير متصل. يتم عرض البيانات المحفوظة.</string>
+
+    <!-- ============ الأخطاء ============ -->
+    <string name="error_generic">حدث خطأ غير متوقع. حاول مرة أخرى.</string>
+    <string name="error_network">لا يوجد اتصال بالإنترنت.</string>
+    <string name="error_server">تعذر الوصول إلى الخادم. حاول لاحقًا.</string>
+    <string name="error_email_required">البريد الإلكتروني مطلوب.</string>
+    <string name="error_email_invalid">أدخل بريدًا إلكترونيًا صحيحًا.</string>
+    <string name="error_password_required">كلمة المرور مطلوبة.</string>
+    <string name="error_password_short">يجب أن تكون كلمة المرور 8 أحرف على الأقل.</string>
+    <string name="error_password_weak">استخدم 8 أحرف على الأقل تتضمن حروفًا وأرقامًا.</string>
+    <string name="error_passwords_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="error_name_required">الاسم مطلوب.</string>
+    <string name="error_phone_invalid">أدخل رقم هاتف مصري صحيحًا.</string>
+    <string name="error_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="error_email_taken">يوجد حساب بهذا البريد الإلكتروني بالفعل.</string>
+    <string name="error_otp_incomplete">أدخل الرمز المكوّن من 4 أرقام.</string>
+    <string name="error_otp_invalid">الرمز غير صحيح أو منتهي الصلاحية.</string>
+    <string name="error_role_denied">لا يمكن لهذا الحساب فتح هذا القسم.</string>
+
+    <!-- ============ تسجيل الدخول ============ -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="login_subtitle">أهلًا بعودتك — اكتشف براندات لم تسمع بها من قبل.</string>
+    <string name="signup_title">إنشاء حساب</string>
+    <string name="signup_subtitle">انضم إلى روبا وابدأ فيد الستايل الخاص بك.</string>
+    <string name="forgot_title">نسيت كلمة المرور</string>
+    <string name="forgot_subtitle">أدخل بريدك الإلكتروني وسنرسل لك رمز تحقق.</string>
+    <string name="otp_title">رمز التحقق</string>
+    <string name="otp_subtitle">أرسلنا رمزًا مكوّنًا من 4 أرقام إلى %1$s</string>
+    <string name="new_password_title">كلمة مرور جديدة</string>
+    <string name="new_password_subtitle">اختر كلمة مرور قوية لم تستخدمها من قبل.</string>
+
+    <string name="hint_full_name">الاسم بالكامل</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_phone">رقم الهاتف</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="hint_otp">رمز من 4 أرقام</string>
+
+    <string name="btn_sign_in">تسجيل الدخول</string>
+    <string name="btn_sign_up">إنشاء حساب</string>
+    <string name="btn_create_account">إنشاء الحساب</string>
+    <string name="btn_reset_password">إعادة تعيين كلمة المرور</string>
+    <string name="btn_verify">تأكيد</string>
+    <string name="btn_resend_otp">إعادة إرسال الرمز</string>
+    <string name="btn_send_code">إرسال الرمز</string>
+    <string name="btn_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="prompt_no_account">ليس لديك حساب؟</string>
+    <string name="prompt_have_account">لديك حساب بالفعل؟</string>
+    <string name="otp_resend_in">إعادة إرسال الرمز خلال %1$ds</string>
+    <string name="terms_notice">بإنشاء حساب، فإنك توافق على شروط استخدام روبا وسياسة الخصوصية.</string>
+    <string name="password_rule">8 أحرف على الأقل تتضمن حروفًا وأرقامًا.</string>
+    <string name="otp_demo_hint">وضع التجربة المحلية — رمزك هو %1$s</string>
+
+    <!-- ============ الأدوار / الشاشات المؤقتة ============ -->
+    <string name="role_user">متسوق</string>
+    <string name="role_admin">مالك براند</string>
+    <string name="role_super_admin">مدير النظام</string>
+    <string name="foundation_title">تم تسجيل دخولك</string>
+    <string name="foundation_role">الدور: %1$s</string>
+    <string name="foundation_note">ستُضاف الشاشات الحقيقية لهذا القسم في المرحلة القادمة.</string>
+
+    <!-- ============ التنقل ============ -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_categories">الأقسام</string>
+    <string name="nav_cart">السلة</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_account">حسابي</string>
+    <string name="nav_discover">استكشاف</string>
+    <string name="nav_notifications">الإشعارات</string>
+    <string name="nav_wallet">المحفظة</string>
+    <string name="nav_orders">الطلبات</string>
+    <string name="nav_requests">الطلبات الواردة</string>
+    <string name="nav_dashboard">لوحة التحكم</string>
+
+    <!-- ============ واجهة عامة ============ -->
+    <string name="search_hint">ابحث عن براندات ومنتجات…</string>
+    <string name="currency_egp">ج.م</string>
+    <string name="nav_search">بحث</string>
+
+    <!-- ============ الترحيب (171:1104) ============ -->
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_step">الخطوة %1$d من %2$d</string>
+    <string name="onboarding_title_1">اكتشف براندات مجهولة</string>
+    <string name="onboarding_desc_1">روبا تجمع براندات مصرية صغيرة لن تجدها في المولات الكبرى — كلها في مكان واحد.</string>
+    <string name="onboarding_title_2">ستايلك، فيدك</string>
+    <string name="onboarding_desc_2">أجب عن استبيان من دقيقتين ويُبنى فيدك حول ذوقك وميزانيتك.</string>
+    <string name="onboarding_title_3">جرّب قبل أن تشتري</string>
+    <string name="onboarding_desc_3">قارن المنتجات جنبًا إلى جنب واستخدم تجربة الذكاء الاصطناعي — 3 محاولات كل شهر.</string>
+    <string name="onboarding_get_started">ابدأ الآن</string>
+
+    <!-- ============ استبيان الستايل (115:411) ============ -->
+    <string name="survey_title">استبيان الستايل</string>
+    <string name="survey_step_label">%1$d من %2$d — دقيقتان</string>
+    <string name="survey_gender">النوع</string>
+    <string name="survey_gender_men">رجال</string>
+    <string name="survey_gender_women">سيدات</string>
+    <string name="survey_gender_unisex">للجميع</string>
+    <string name="survey_style">ستايلك المفضل</string>
+    <string name="survey_budget">ميزانيتك</string>
+    <string name="survey_categories">الأقسام المفضلة</string>
+    <string name="survey_ai_note">توليد بالذكاء الاصطناعي: 3 محاولات شهريًا</string>
+    <string name="survey_continue">متابعة</string>
+    <string name="survey_finish">شاهد فيدي</string>
+    <string name="survey_saved">تم حفظ ملف الستايل الخاص بك.</string>
+    <string name="style_casual">كاجوال</string>
+    <string name="style_street">ستريت وير</string>
+    <string name="style_minimal">مينيمال</string>
+    <string name="style_boho">بوهو</string>
+    <string name="style_sporty">سبورتي</string>
+    <string name="style_classic">كلاسيك</string>
+    <string name="style_edgy">عصري جريء</string>
+    <string name="budget_under_500">أقل من 500</string>
+    <string name="budget_500_1500">500 – 1,500</string>
+    <string name="budget_1500_3000">1,500 – 3,000</string>
+    <string name="budget_over_3000">3,000+</string>
+
+    <!-- ============ الرئيسية (185:1221) ============ -->
+    <string name="home_greeting">أهلًا، %1$s</string>
+    <string name="home_for_you">مخصص لك</string>
+    <string name="home_new_arrivals">وصل حديثًا</string>
+    <string name="home_brands">براندات تستحق المتابعة</string>
+    <string name="home_categories">الأقسام</string>
+    <string name="home_men_women">تسوق حسب</string>
+    <string name="home_empty_feed">الفيد فارغ — أجب عن استبيان الستايل لتخصيصه.</string>
+    <string name="home_take_survey">ابدأ الاستبيان</string>
+
+    <!-- ============ التصفية (185:1402, 185:1496) ============ -->
+    <string name="listing_title">تصفّح</string>
+    <string name="listing_results">%1$d منتج</string>
+    <string name="listing_empty_title">لا توجد منتجات</string>
+    <string name="listing_empty_desc">جرّب تصفية أخرى أو عد لاحقًا.</string>
+    <string name="filter_title">تصفية</string>
+    <string name="filter_category">القسم</string>
+    <string name="filter_gender">النوع</string>
+    <string name="filter_price">السعر</string>
+    <string name="filter_size">المقاس</string>
+    <string name="filter_clear">مسح الكل</string>
+    <string name="filter_apply">تطبيق</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="sort_price_low">السعر: من الأقل</string>
+    <string name="sort_price_high">السعر: من الأعلى</string>
+    <string name="sort_rating">الأعلى تقييمًا</string>
+    <string name="search_results_for">نتائج عن “%1$s”</string>
+    <string name="search_empty_title">لا توجد نتائج</string>
+    <string name="search_empty_desc">جرّب كلمة أخرى أو امسح التصفية.</string>
+    <string name="category_tops">عليون</string>
+    <string name="category_bottoms">سفلية</string>
+    <string name="category_dresses">فساتين</string>
+    <string name="category_outerwear">ملابس خارجية</string>
+    <string name="category_shoes">أحذية</string>
+    <string name="category_accessories">إكسسوارات</string>
+    <string name="category_bags">حقائب</string>
+    <string name="category_other">أخرى</string>
+
+    <!-- ============ المنتج (195:210) ============ -->
+    <string name="product_add_to_cart">أضف إلى السلة</string>
+    <string name="product_added">تمت الإضافة إلى سلتك</string>
+    <string name="product_sizes">المقاس</string>
+    <string name="product_colors">اللون</string>
+    <string name="product_description">الوصف</string>
+    <string name="product_reviews">التقييمات</string>
+    <string name="product_no_reviews">لا توجد تقييمات بعد.</string>
+    <string name="product_in_stock">متاح: %1$d</string>
+    <string name="product_out_of_stock">نفدت الكمية</string>
+    <string name="product_rating_count">%1$s · %2$d تقييم</string>
+    <string name="product_save">حفظ</string>
+    <string name="product_saved">تم الحفظ</string>
+    <string name="product_compare">مقارنة</string>
+    <string name="product_select_size">اختر المقاس أولًا.</string>
+    <string name="product_similar">المزيد من هذا البراند</string>
+
+    <!-- ============ تجربة بالذكاء (185:1993, 185:2039) ============ -->
+    <string name="ai_try_on">تجربة بالذكاء الاصطناعي</string>
+    <string name="ai_try_on_subtitle">شاهد هذا القطعة عليك قبل الشراء.</string>
+    <string name="ai_pick_photo">اختر صورة</string>
+    <string name="ai_run">جرّبها عليّ</string>
+    <string name="ai_no_photo">اختر صورة أولًا.</string>
+    <string name="ai_attempts_left">%1$d من %2$d محاولات متبقية هذا الشهر</string>
+    <string name="ai_working">نجهّز إطلالتك…</string>
+    <string name="ai_result_ready">تجربتك جاهزة.</string>
+    <string name="ai_result_note">وضع تجريبي: نداء النموذج الحقيقي يتم عبر الوكيل الخاص بك.</string>
+    <string name="ai_limit_title">انتهت محاولات الشهر</string>
+    <string name="ai_limit_desc">استخدمت 3 محاولات للذكاء الاصطناعي هذا الشهر. تتجدد في اليوم الأول.</string>
+    <string name="ai_back_to_product">العودة إلى المنتج</string>
+
+    <!-- ============ السلة (186:2589, 186:2673) ============ -->
+    <string name="cart_empty_title">سلتك فارغة</string>
+    <string name="cart_empty_desc">المنتجات التي تضيفها ستظهر هنا.</string>
+    <string name="cart_start_shopping">ابدأ التسوق</string>
+    <string name="cart_summary">الملخص</string>
+    <string name="cart_subtotal">المجموع الفرعي</string>
+    <string name="cart_shipping">الشحن</string>
+    <string name="cart_free">مجاني</string>
+    <string name="cart_total">الإجمالي</string>
+    <string name="cart_checkout">إتمام الطلب</string>
+    <string name="cart_qty">الكمية</string>
+    <string name="cart_remove">إزالة</string>
+    <string name="cart_item_count">%1$d عناصر</string>
+
+    <!-- ============ إتمام الطلب (186:2520, 186:2696) ============ -->
+    <string name="checkout_title">إتمام الطلب</string>
+    <string name="checkout_delivery">بيانات التوصيل</string>
+    <string name="checkout_full_name">الاسم بالكامل</string>
+    <string name="checkout_phone">رقم الهاتف</string>
+    <string name="checkout_address">العنوان</string>
+    <string name="checkout_city">المدينة</string>
+    <string name="checkout_payment">طريقة الدفع</string>
+    <string name="pay_card">بطاقة</string>
+    <string name="pay_cash">الدفع عند الاستلام</string>
+    <string name="checkout_place_order">تأكيد الطلب</string>
+    <string name="checkout_review">راجع طلبك</string>
+    <string name="checkout_error_address">املأ جميع بيانات التوصيل.</string>
+    <string name="order_confirmed_title">تم تأكيد الطلب</string>
+    <string name="order_confirmed_desc">شكرًا لك! سنعلمك فور شحنه.</string>
+    <string name="order_number">طلب #%1$s</string>
+    <string name="order_track">تتبع الطلب</string>
+    <string name="order_keep_shopping">متابعة التسوق</string>
+
+    <!-- ============ الطلبات (186:3415, 186:3451) ============ -->
+    <string name="orders_title">طلباتي</string>
+    <string name="orders_empty_title">لا توجد طلبات بعد</string>
+    <string name="orders_empty_desc">الطلبات التي تضعها ستظهر هنا.</string>
+    <string name="tracking_title">تتبع الطلب</string>
+    <string name="order_placed">وُضع في %1$s</string>
+    <string name="status_pending">قيد الانتظار</string>
+    <string name="status_confirmed">تم التأكيد</string>
+    <string name="status_in_progress">قيد التجهيز</string>
+    <string name="status_shipped">تم الشحن</string>
+    <string name="status_delivered">تم التوصيل</string>
+    <string name="status_canceled">ملغي</string>
+
+    <!-- ============ المفضلة (186:3119, 186:3198) ============ -->
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_empty_title">لم تحفظ شيئًا بعد</string>
+    <string name="favorites_empty_desc">اضغط القلب على أي منتج ليظهر هنا.</string>
+    <string name="favorites_count">%1$d محفوظ</string>
+
+    <!-- ============ المقارنة (186:3242) ============ -->
+    <string name="compare_title">مقارنة</string>
+    <string name="compare_empty_title">لا يوجد ما تقارنه</string>
+    <string name="compare_empty_desc">أضف حتى 3 منتجات لمقارنتها جنبًا إلى جنب.</string>
+    <string name="compare_add">أضف للمقارنة</string>
+    <string name="compare_full">يمكنك مقارنة 3 منتجات كحد أقصى. أزل واحدًا أولًا.</string>
+    <string name="compare_added">تمت الإضافة للمقارنة</string>
+    <string name="compare_row_price">السعر</string>
+    <string name="compare_row_brand">البراند</string>
+    <string name="compare_row_sizes">المقاسات</string>
+    <string name="compare_row_stock">المخزون</string>
+    <string name="compare_row_rating">التقييم</string>
+    <string name="compare_row_category">القسم</string>
+
+    <!-- ============ الحساب (186:3313) ============ -->
+    <string name="account_title">حسابي</string>
+    <string name="account_my_orders">طلباتي</string>
+    <string name="account_style">ملف الستايل</string>
+    <string name="account_style_desc">أعد الاستبيان أو صفّر فيدك</string>
+    <string name="account_policies">سياسات البائع</string>
+    <string name="account_policies_desc">الشحن والإرجاع والخصوصية</string>
+    <string name="account_ai_quota">محاولات الذكاء: %1$d من %2$d متبقية</string>
+    <string name="account_delete">حذف الحساب</string>
+    <string name="account_member_since">عضو منذ %1$s</string>
+    <string name="account_role_admin_note">أنت تدير براندًا على روبا.</string>
+
+    <!-- ============ صفحة البراند (مشتقة) ============ -->
+    <string name="brand_about">عن البراند</string>
+    <string name="brand_products">المنتجات</string>
+    <string name="brand_contact">تواصل</string>
+    <string name="brand_whatsapp">واتساب</string>
+    <string name="brand_call">اتصال</string>
+    <string name="brand_instagram">إنستجرام</string>
+    <string name="brand_website">الموقع</string>
+    <string name="brand_follow">متابعة</string>
+    <string name="brand_following">تتابع</string>
+    <string name="brand_policies">صفحات السياسات</string>
+    <string name="brand_not_found">هذا البراند لم يعد متاحًا.</string>
+
+    <!-- ============ سياسات البائع (مشتقة) ============ -->
+    <string name="policy_shipping">سياسة الشحن</string>
+    <string name="policy_returns">الإرجاع والاستبدال</string>
+    <string name="policy_privacy">سياسة الخصوصية</string>
+    <string name="policy_empty">لم تُنشر هذه السياسة بعد.</string>
+    <string name="policy_last_updated">آخر تحديث %1$s</string>
+
+    <!-- ============ إضافات المرحلة 2 ============ -->
+    <string name="badge_discount">خصم</string>
+    <string name="badge_new">جديد</string>
+    <string name="badge_local">براند محلي</string>
+
+    <string name="home_bestsellers">الأكثر مبيعًا</string>
+    <string name="home_promo_badge">جديد هذا الأسبوع</string>
+    <string name="home_promo_title">أزياء محتشمة عصرية لأجوائك اليومية</string>
+    <string name="home_shop_now">تسوّق الآن</string>
+    <string name="home_cat_offers">عروض</string>
+    <string name="home_cat_care">عناية</string>
+    <string name="home_cat_clothing">ملابس</string>
+    <string name="home_cat_brands">براندات</string>
+    <string name="home_by_style">حسب الستايل</string>
+    <string name="home_notifications">الإشعارات</string>
+
+    <string name="listing_sort_label">الترتيب: %1$s</string>
+    <string name="filter_apply_count">تطبيق (%1$d)</string>
+    <string name="filter_modest">محتشم فقط</string>
+    <string name="filter_price_under_500">أقل من 500 ج.م</string>
+    <string name="filter_price_500_1000">500 – 1000 ج.م</string>
+    <string name="filter_price_over_1000">أكثر من 1000 ج.م</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_size_one">مقاس واحد</string>
+
+    <string name="product_share">مشاركة</string>
+    <string name="product_size_guide">دليل المقاسات</string>
+    <string name="product_reviews_count">التقييمات (%1$d)</string>
+    <string name="product_tax_note">الأسعار تشمل ضريبة القيمة المضافة. الإرجاع خلال 14 يومًا.</string>
+    <string name="product_no_similar">لا توجد منتجات أخرى من هذا البراند بعد.</string>
+    <string name="product_images_placeholder">صور المنتج قادمة من البراند</string>
+
+    <string name="ai_gallery">المعرض</string>
+    <string name="ai_camera">الكاميرا</string>
+    <string name="ai_upload_title">أضف صورة واضحة لك كاملة الطول لنولّد لك التجربة</string>
+    <string name="ai_upload_helper">يفضل إضاءة جيدة وخلفية بسيطة للحصول على أدق نتيجة.</string>
+    <string name="ai_generate">توليد التجربة</string>
+    <string name="ai_quota_chip">متاح: %1$d محاولات هذا الشهر</string>
+    <string name="ai_quota_exhausted">%1$d / %2$d متبقية</string>
+    <string name="ai_limit_body">لقد استهلكت المحاولات الثلاث المجانية للتجربة بالذكاء الاصطناعي هذا الشهر. يُعاد الرصيد تلقائيًا في بداية الشهر القادم.</string>
+    <string name="ai_renewal">موعد التجديد القادم</string>
+
+    <string name="cart_size">المقاس: %1$s</string>
+    <string name="cart_color">اللون: %1$s</string>
+
+    <string name="checkout_discount_hint">أدخلي كود الخصم</string>
+    <string name="checkout_apply">تطبيق</string>
+    <string name="checkout_total_due">الإجمالي المستحق</string>
+
+    <string name="order_summary_address">العنوان</string>
+    <string name="order_summary_payment">طريقة الدفع</string>
+    <string name="order_items_count">%1$d منتجات</string>
+    <string name="order_item_count">%1$d منتج</string>
+
+    <string name="favorites_empty_cta">استكشفي المنتجات</string>
+
+    <string name="compare_hint">قارن حتى 3 منتجات من براندات مختلفة جنبًا إلى جنب.</string>
+    <string name="compare_add_to_cart">أضف للسلة</string>
+
+    <string name="account_profile">الملف الشخصي</string>
+    <string name="account_addresses">العناوين المحفوظة</string>
+    <string name="account_cards">البطاقات والمحفظة</string>
+    <string name="account_appearance">المظهر (فاتح)</string>
+    <string name="account_delete_hint">سيؤدي هذا إلى حذف حسابك وبياناته نهائيًا.</string>
+
+    <string name="orders_track">تتبع الطلب</string>
+    <string name="orders_details">عرض التفاصيل</string>
+    <string name="orders_hide_details">إخفاء التفاصيل</string>
+
+    <string name="tracking_eta">موعد التوصيل المتوقع</string>
+    <string name="step_placed">تم استلام الطلب</string>
+    <string name="step_confirmed">تم التأكيد</string>
+    <string name="step_shipped">تم الشحن</string>
+    <string name="step_out_for_delivery">قيد التوصيل</string>
+    <string name="step_delivered">تم التوصيل</string>
+    <string name="tracking_courier_on_way">المندوب في طريقه إلى %1$s</string>
+    <string name="tracking_soon">قريبًا</string>
+
+    <string name="brand_write_review">اكتب تقييمًا</string>
+    <string name="brand_view_all_policies">عرض كل السياسات</string>
+    <string name="onboarding_illustration">مساحة مخصّصة لصورة الأزياء المصرية</string>
+    <string name="feature_soon">قريبًا</string>
+
+    <!-- أسماء وجهات التنقل + موارد مشتركة -->
+    <string name="product_title">المنتج</string>
+    <string name="brand_title">البراند</string>
+    <string name="policy_title">السياسة</string>
+    <string name="ai_title">التجربة بالذكاء الاصطناعي</string>
+    <string name="confirmed_title">تم التأكيد</string>
+    <string name="cart_title_with_count">السلة (%1$d)</string>
+    <string name="favorites_title_with_count">المفضلة (%1$d)</string>
+    <string name="account_soon">قريبًا</string>
+    <string name="account_light_only">روبًا حاليًا بوضع فاتح فقط.</string>
+    <string name="checkout_discount_invalid">هذا الكود غير صالح.</string>
+    <string name="checkout_placing">جارٍ تنفيذ طلبك…</string>
+    <string name="compare_empty_cta">تصفّحي المنتجات</string>
+
+    <!-- نصوص السياسات العامة (عند عدم تحديد براند) -->
+    <string name="policy_body_shipping">تُشحن الطلبات إلى جميع محافظات مصر خلال 2–5 أيام عمل. الشحن مجاني للطلبات فوق 1500 ج.م، وغير ذلك ثابت 50 ج.م. ستصلك رابطة تتبع برسالة نصية فور خروج طلبك من البراند. الدفع عند الاستلام متاح في كل المناطق، والدفع بالبطاقة يتم عبر بوابة آمنة.</string>
+    <string name="policy_body_returns">يمكنك إرجاع أو استبدال أي قطعة خلال 14 يومًا من الاستلام بشرط ألا تكون مستعملة وبموجود الأوسمة والفاتورة الأصلية. تواصل مع البراند من صفحة المنتج لبدء الإرجاع، ويتم استلام القطعة خلال يومَي عمل. تُعاد المبالغ إلى وسيلة الدفع الأصلية خلال 7 أيام عمل، وشحن الاستبدال مجاني عند تغيير المقاس.</string>
+    <string name="policy_body_privacy">نجمع فقط البيانات اللازم لتشغيل حسابك وتنفيذ طلباتك: الاسم والبريد والهاتف والعنوان وسجل الطلبات. لا نبيع بياناتك ولا نشاركها مع أطراف ثالثة عدا مزود الدفع ومندوب التوصيل. يمكنك طلب نسخة من بياناتك أو حذفها نهائيًا في أي وقت من حسابك، ونُنفّذ الحذف خلال 30 يومًا.</string>
+
+    <!-- ===================== المرحلة 3: الأدمن / صاحب البراند ===================== -->
+    <string name="admin_greeting">مرحبًا، %1$s</string>
+    <string name="admin_my_brand">براندك</string>
+    <string name="admin_products">منتجاتي</string>
+    <string name="admin_products_count">%1$d منتج</string>
+    <string name="admin_add_product">إضافة منتج</string>
+    <string name="admin_request_product">طلب منتج جديد</string>
+    <string name="admin_pending_orders">طلبات قيد الانتظار</string>
+    <string name="admin_revenue">المبيعات</string>
+    <string name="admin_transactions">آخر المعاملات</string>
+    <string name="admin_analysis">التحليلات</string>
+    <string name="admin_best_sellers">الأكثر مبيعًا</string>
+    <string name="admin_pieces_sold">بِيع %1$d قطعة</string>
+    <string name="admin_total_purchase">إجمالي المشتريات</string>
+    <string name="admin_net_profit">صافي الربح</string>
+    <string name="admin_payouts">التحويلات</string>
+    <string name="admin_exchanges">الاستبدال والإرجاع</string>
+    <string name="admin_size_guide">دليل المقاسات</string>
+    <string name="admin_notifications_empty">لا توجد إشعارات جديدة</string>
+    <string name="admin_notifications_desc">ستظهر الطلبات والطلبات الجديدة هنا.</string>
+    <string name="admin_notification_order">طلب جديد #%1$s يحتاج مراجعة</string>
+    <string name="admin_notification_request">طلب منتج من %1$s</string>
+    <string name="admin_order_review">مراجعة الطلب</string>
+    <string name="admin_order_next">تحديث الحالة إلى %1$s</string>
+    <string name="admin_order_status_updated">تم تحديث حالة الطلب</string>
+    <string name="admin_products_empty">لا توجد منتجات بعد</string>
+    <string name="admin_products_empty_desc">أضف أول منتج لتبدأ البيع.</string>
+    <string name="admin_requests_empty">لا توجد طلبات معلقة</string>
+    <string name="admin_requests_empty_desc">تظهر المنتجات المنتظرة الموافقة هنا.</string>
+    <string name="admin_pending_approval">بانتظار الموافقة</string>
+    <string name="admin_withdraw">سحب الطلب</string>
+    <string name="admin_withdrawn">تم سحب الطلب</string>
+    <string name="admin_product_editor_new">منتج جديد</string>
+    <string name="admin_product_editor_edit">تعديل المنتج</string>
+    <string name="admin_field_name">اسم المنتج</string>
+    <string name="admin_field_price">السعر (ج.م)</string>
+    <string name="admin_field_old_price">السعر القديم (ج.م)</string>
+    <string name="admin_field_stock">المخزون</string>
+    <string name="admin_field_sizes">المقاسات (مفصولة بفاصلة)</string>
+    <string name="admin_field_description">الوصف</string>
+    <string name="admin_field_category">الفئة</string>
+    <string name="admin_saved">تم الحفظ</string>
+    <string name="admin_error_price">أدخل سعرًا صحيحًا</string>
+    <string name="admin_error_stock">أدخل كمية مخزون صحيحة</string>
+    <string name="admin_wallet_balance">الرصيد المتاح</string>
+    <string name="admin_wallet_note">تُسوّى مدفوعات البطاقة عبر روبا، بينما تُجمع طلبات الدفع عند الاستلام من البراند.</string>
+    <string name="admin_policies_edit">تعديل سياسات البراند</string>
+    <string name="admin_policies_saved">تم حفظ السياسات</string>
+    <string name="admin_policy_shipping_hint">نص سياسة الشحن</string>
+    <string name="admin_policy_returns_hint">نص سياسة الاستبدال والإرجاع</string>
+    <string name="admin_policy_privacy_hint">نص سياسة الخصوصية</string>
+    <string name="admin_style_reset">إعادة ضبط ملف الستايل</string>
+    <string name="admin_style_reset_done">تمت إعادة ضبط ملف الستايل</string>
+    <string name="admin_discover_other">منتجات من براندات أخرى</string>
+    <string name="admin_discover_empty">لا توجد منتجات أخرى بعد</string>
+    <string name="admin_kpi_products">المنتجات</string>
+    <string name="admin_kpi_orders">الطلبات</string>
+    <string name="admin_kpi_rating">التقييم</string>
+    <string name="admin_kpi_sales">المبيعات</string>
+    <string name="admin_size_guide_body">دليل المقاسات: S = 36، M = 38، L = 40، XL = 42 (بالسنتيمتر). تُقاس القطعة وهي مسطّحة، مع سماحية 1–2 سم. إن كنت بين مقاسين فاختر الأكبر لقصة مريحة.</string>
+    <string name="admin_commission_note">تحتفظ روبا برسوم خدمة 10% على طلبات البطاقة، وتُسوّى طلبات الدفع عند الاستلام مباشرة مع البراند.</string>
+
+    <!-- ===================== المرحلة 4: السوبر أدمن ===================== -->
+    <string name="sa_brands_title">البراندات</string>
+    <string name="sa_requests_title">الطلبات</string>
+    <string name="sa_add_brand">إضافة براند جديد</string>
+    <string name="sa_order_override">تعديل الطلب</string>
+    <string name="sa_dashboard_overview">نظرة عامة على المنصة</string>
+    <string name="sa_kpi_brands">البراندات النشطة</string>
+    <string name="sa_kpi_gmv">إجمالي المبيعات</string>
+    <string name="sa_kpi_profit">صافي الربح</string>
+    <string name="sa_kpi_ai">محاولات الذكاء الاصطناعي</string>
+    <string name="sa_active_brands">%1$d نشط</string>
+    <string name="sa_pending_brands">%1$d بانتظار الموافقة</string>
+    <string name="sa_gmv">إجمالي قيمة المعاملات</string>
+    <string name="sa_aov">متوسط قيمة الطلب</string>
+    <string name="sa_net_profit">صافي ربح المنصة</string>
+    <string name="sa_ai_attempts">%1$d محاولة هذا الشهر</string>
+    <string name="sa_commission">العمولة: 10% على طلبات البطاقة</string>
+    <string name="sa_brands_directory">دليل البراندات</string>
+    <string name="sa_brands_empty">لا توجد براندات بعد</string>
+    <string name="sa_approve">موافقة</string>
+    <string name="sa_suspend">إيقاف</string>
+    <string name="sa_unsuspend">إعادة التفعيل</string>
+    <string name="sa_feature">إبراز</string>
+    <string name="sa_unfeature">إلغاء الإبراز</string>
+    <string name="sa_remove_brand">حذف البراند</string>
+    <string name="sa_brand_pending">بانتظار الموافقة</string>
+    <string name="sa_brand_suspended">موقوف</string>
+    <string name="sa_brand_featured">مُبرز</string>
+    <string name="sa_brand_active">نشط</string>
+    <string name="sa_requests_empty">لا توجد طلبات معلقة</string>
+    <string name="sa_request_details">تفاصيل الطلب</string>
+    <string name="sa_cancel_request">إلغاء الطلب</string>
+    <string name="sa_approve_request">الموافقة على الطلب</string>
+    <string name="sa_brand_form_name">اسم البراند</string>
+    <string name="sa_brand_form_city">المدينة</string>
+    <string name="sa_brand_form_bio">نبذة عن البراند</string>
+    <string name="sa_brand_form_email">بريد المالك</string>
+    <string name="sa_brand_generated_credentials">بيانات تجريبية: %1$s / %2$s</string>
+    <string name="sa_brand_website_hint">رابط الموقع (اختياري - جاهز في نموذج البيانات)</string>
+    <string name="sa_shopify_out_of_scope">دمج Shopify جاهز في نموذج البيانات فقط في هذه النسخة.</string>
+    <string name="sa_brand_created_pending">تم حفظ البراند بانتظار الموافقة — وافق عليه من شاشة الطلبات.</string>
+    <string name="sa_orders_global">كل الطلبات</string>
+    <string name="sa_orders_all">الكل</string>
+    <string name="sa_orders_active">نشطة</string>
+    <string name="sa_orders_canceled">ملغية</string>
+    <string name="sa_order_breakdown">تفاصيل الطلب</string>
+    <string name="sa_override_actions">إجراءات تعديل</string>
+    <string name="sa_cancel_order">إلغاء الطلب</string>
+    <string name="sa_update_carrier">تحديث شركة الشحن</string>
+    <string name="sa_approve_refund">الموافقة على الاسترداد</string>
+    <string name="sa_carrier_hint">اسم شركة الشحن</string>
+    <string name="sa_order_updated">تم تحديث الطلب</string>
+    <string name="sa_finance">المالية والتحويلات</string>
+    <string name="sa_finance_gmv">إجمالي قيمة المعاملات</string>
+    <string name="sa_finance_profit">صافي ربح المنصة (10% من طلبات البطاقة)</string>
+    <string name="sa_finance_payouts">تحويلات البراندات وتسوياتها</string>
+    <string name="sa_finance_subscriptions">خطط الاشتراك والفوترة</string>
+    <string name="sa_catalog">إدارة الكتالوج والمحتوى</string>
+    <string name="sa_product_moderation">مراجعة المنتجات والموافقة</string>
+    <string name="sa_categories_tags">الفئات والوسوم العامة</string>
+    <string name="sa_banners_promo">البنرات وأكواد الخصم</string>
+    <string name="sa_no_pending_products">لا توجد منتجات بانتظار الموافقة</string>
+    <string name="sa_ai_usage">تحليلات الذكاء الاصطناعي</string>
+    <string name="sa_ai_attempts_month">المحاولات حسب الشهر</string>
+    <string name="sa_ai_tier_quotas">الحد: 3 محاولات لكل مستخدم شهريًا</string>
+    <string name="sa_ai_logs">سجل ميزات الذكاء الاصطناعي</string>
+    <string name="sa_settings">النظام والإعدادات</string>
+    <string name="sa_roles_permissions">أدوار وصلاحيات الأدمن</string>
+    <string name="sa_admins_invites">الأدمن المدعوون</string>
+    <string name="sa_invite_email">دعوة عبر البريد</string>
+    <string name="sa_invite_role_admin">صاحب براند</string>
+    <string name="sa_invite_role_super">سوبر أدمن</string>
+    <string name="sa_invite_send">إرسال الدعوة</string>
+    <string name="sa_invited">تم حفظ الدعوة</string>
+    <string name="sa_audit_logs">سجلات النظام</string>
+    <string name="sa_integrations">التكاملات (الدفع / الرسائل / الواجهات)</string>
+    <string name="sa_notifications_empty">لا توجد تنبيهات على المنصة</string>
+    <string name="sa_notification_brand">براند جديد: %1$s</string>
+    <string name="sa_notification_product">طلب منتج: %1$s</string>
+    <string name="sa_notification_order">الطلب #%1$s يحتاج مراجعة</string>
+    <string name="sa_manage_brands">البراندات والتحقق</string>
+    <string name="sa_manage_requests">الطلبات</string>
+    <string name="sa_manage_orders">الطلبات والتنفيذ</string>
+    <string name="sa_manage_finance">المالية</string>
+    <string name="sa_manage_catalog">الكتالوج والمحتوى</string>
+    <string name="sa_manage_ai">الذكاء الاصطناعي</string>
+    <string name="sa_manage_settings">إعدادات النظام</string>
+    <string name="consent_title">ساعدنا في تحسين روبا</string>
+    <string name="consent_body">هل تسمح بجمع إحصائيات استخدام مجهولة الهوية لتحسين التطبيق؟ لا نجمع بيانات شخصية أو تفاصيل الطلبات، ويمكنك تغيير اختيارك في أي وقت من حسابك.</string>
+    <string name="consent_accept">السماح بالتحليلات</string>
+    <string name="consent_decline">لا، شكرًا</string>
+    <string name="consent_settings">الخصوصية والتحليلات</string>
+    <string name="consent_status_on">التحليلات مفعّلة</string>
+    <string name="consent_status_off">التحليلات متوقفة</string>
+
+</resources>

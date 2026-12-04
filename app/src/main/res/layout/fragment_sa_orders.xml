@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Super Admin global orders (flows 31:4754 / 34:5621). -->
+<com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/stateful"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_default">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/app_bar_height"
+            android:background="@drawable/bg_app_bar"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/screen_gutter"
+            android:paddingEnd="@dimen/space_8">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/sa_orders_global"
+                android:textAppearance="@style/TextAppearance.Ropa.H3"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/filter_group"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingTop="@dimen/space_12"
+                android:paddingEnd="@dimen/screen_gutter"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sa_filter_all"
+                    style="@style/Widget.Ropa.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/segment_height"
+                    android:minHeight="@dimen/segment_height"
+                    android:text="@string/sa_orders_all" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sa_filter_active"
+                    style="@style/Widget.Ropa.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/segment_height"
+                    android:minHeight="@dimen/segment_height"
+                    android:text="@string/sa_orders_active" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sa_filter_canceled"
+                    style="@style/Widget.Ropa.Segment"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/segment_height"
+                    android:minHeight="@dimen/segment_height"
+                    android:text="@string/sa_orders_canceled" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </HorizontalScrollView>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_orders"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/screen_gutter"
+            android:paddingEnd="@dimen/screen_gutter"
+            android:paddingBottom="@dimen/space_24"
+            tools:itemCount="2"
+            tools:listitem="@layout/item_sa_order" />
+
+        <TextView
+            android:id="@+id/text_empty"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/orders_empty_title"
+            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+            android:textColor="@color/text_secondary"
+            android:visibility="gone" />
+    </LinearLayout>
+</com.ropa.app.core.ui.StatefulLayout>

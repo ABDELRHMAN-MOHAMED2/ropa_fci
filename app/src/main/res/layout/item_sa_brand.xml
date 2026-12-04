@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_root"
+    style="@style/Widget.Ropa.Card.Raised"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_12">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:layout_width="@dimen/avatar_size"
+                android:layout_height="@dimen/avatar_size"
+                android:background="@drawable/bg_circle_sage_solid">
+
+                <TextView
+                    android:id="@+id/text_logo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:textAppearance="@style/TextAppearance.Ropa.H3"
+                    android:textColor="@color/text_primary"
+                    tools:text="ن" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_12"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                    android:textColor="@color/text_primary"
+                    tools:text="نُور ستوديو" />
+
+                <TextView
+                    android:id="@+id/text_meta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Ropa.BodyS"
+                    android:textColor="@color/text_secondary"
+                    tools:text="Cairo · 4 products" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/text_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_status_default"
+                android:paddingStart="@dimen/space_8"
+                android:paddingTop="@dimen/space_4"
+                android:paddingEnd="@dimen/space_8"
+                android:paddingBottom="@dimen/space_4"
+                android:textAppearance="@style/TextAppearance.Ropa.LabelS"
+                tools:text="Active" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_approve"
+                style="@style/Widget.Ropa.Button.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/space_6"
+                android:layout_weight="1"
+                android:minHeight="@dimen/button_height_s"
+                android:text="@string/sa_approve"
+                android:textAppearance="@style/TextAppearance.Ropa.ButtonS" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_suspend"
+                style="@style/Widget.Ropa.Button.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/space_6"
+                android:layout_weight="1"
+                android:minHeight="@dimen/button_height_s"
+                android:text="@string/sa_suspend"
+                android:textAppearance="@style/TextAppearance.Ropa.ButtonS" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_feature"
+                style="@style/Widget.Ropa.Button.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/button_height_s"
+                android:text="@string/sa_feature"
+                android:textAppearance="@style/TextAppearance.Ropa.ButtonS" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_remove"
+            style="@style/Widget.Ropa.Button.Ghost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:minHeight="@dimen/button_height_s"
+            android:text="@string/sa_remove_brand"
+            android:textAppearance="@style/TextAppearance.Ropa.ButtonS"
+            android:textColor="@color/status_canceled_text" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

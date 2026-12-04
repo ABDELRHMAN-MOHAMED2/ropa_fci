@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- heart - Figma Icon component (node 27:85), 24px grid, 2px stroke. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M12 20.5C12 20.5 4 15.3 4 9.9C4 7.2 6.2 5.1 8.7 5.1C10.3 5.1 11.6 6 12 7.2C12.4 6 13.7 5.1 15.3 5.1C17.8 5.1 20 7.2 20 9.9C20 15.3 12 20.5 12 20.5Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#572C43"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

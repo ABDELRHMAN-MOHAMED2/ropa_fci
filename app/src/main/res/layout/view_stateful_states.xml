@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- State layers inflated by StatefulLayout (content = XML children). -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- LOADING -->
+    <LinearLayout
+        android:id="@+id/state_loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <ProgressBar
+            android:layout_width="@dimen/icon_32"
+            android:layout_height="@dimen/icon_32"
+            android:indeterminateTint="@color/brand_primary"
+            style="@style/Widget.Ropa.CircularProgress" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:text="@string/state_loading"
+            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+
+    <!-- EMPTY -->
+    <LinearLayout
+        android:id="@+id/state_empty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/space_32"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="@dimen/icon_32"
+            android:layout_height="@dimen/icon_32"
+            android:importantForAccessibility="no"
+            android:src="@drawable/icon_tag"
+            app:tint="@color/text_disabled"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+        <TextView
+            android:id="@+id/empty_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_16"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Ropa.H3"
+            android:textColor="@color/text_primary"
+            tools:text="@string/state_empty_title"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+        <TextView
+            android:id="@+id/empty_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_8"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+            android:textColor="@color/text_secondary"
+            tools:text="@string/state_empty_desc"
+            xmlns:tools="http://schemas.android.com/tools" />
+    </LinearLayout>
+
+    <!-- ERROR -->
+    <LinearLayout
+        android:id="@+id/state_error"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/space_32"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="@dimen/icon_32"
+            android:layout_height="@dimen/icon_32"
+            android:importantForAccessibility="no"
+            android:src="@drawable/icon_info"
+            app:tint="@color/feedback_error_text"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+        <TextView
+            android:id="@+id/error_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_16"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Ropa.H3"
+            android:textColor="@color/text_primary"
+            tools:text="@string/state_error_title"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+        <TextView
+            android:id="@+id/error_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_8"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+            android:textColor="@color/text_secondary"
+            tools:text="@string/state_error_desc"
+            xmlns:tools="http://schemas.android.com/tools" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/error_retry"
+            style="@style/Widget.Ropa.Button.Secondary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_24"
+            android:text="@string/action_retry"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</merge>

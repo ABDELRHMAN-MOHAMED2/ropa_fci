@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Admin product / approval-request row (flows 13:4069 and 14:4531). -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_root"
+    style="@style/Widget.Ropa.Card.Raised"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/space_12">
+
+        <FrameLayout
+            android:layout_width="56dp"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_image_placeholder">
+
+            <ImageView
+                android:layout_width="@dimen/icon_20"
+                android:layout_height="@dimen/icon_20"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/icon_tag" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_12"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/text_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                android:textColor="@color/text_primary"
+                tools:text="فستان كتان مطرز" />
+
+            <TextView
+                android:id="@+id/text_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.Ropa.LabelS"
+                android:textColor="@color/text_secondary"
+                tools:text="EGP 699.00" />
+
+            <TextView
+                android:id="@+id/text_meta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:textAppearance="@style/TextAppearance.Ropa.Caption"
+                android:textColor="@color/text_disabled"
+                tools:text="Stock: 12" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btn_action"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_edit"
+            android:padding="@dimen/space_8"
+            android:src="@drawable/icon_arrow_left" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

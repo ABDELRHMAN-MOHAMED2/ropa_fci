@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  User (shopper) graph - Phase 2.
+  5 bottom tabs (ids MUST match menu/menu_user.xml) + detail destinations.
+  Flows board: user flow 0-1; screen node ids are listed in SCREENS.md.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_user"
+    app:startDestination="@id/home">
+
+    <!-- ===================== TABS (bottom nav) ===================== -->
+
+    <fragment
+        android:id="@+id/home"
+        android:name="com.ropa.app.feature.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/search"
+        android:name="com.ropa.app.feature.listing.ListingFragment"
+        android:label="@string/nav_search">
+        <argument
+            android:name="query"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="category"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cart"
+        android:name="com.ropa.app.feature.cart.CartFragment"
+        android:label="@string/nav_cart" />
+
+    <fragment
+        android:id="@+id/favorites"
+        android:name="com.ropa.app.feature.favorites.FavoritesFragment"
+        android:label="@string/nav_favorites" />
+
+    <fragment
+        android:id="@+id/account"
+        android:name="com.ropa.app.feature.account.AccountFragment"
+        android:label="@string/nav_account" />
+
+    <!-- ===================== ONBOARDING / SURVEY ===================== -->
+
+    <fragment
+        android:id="@+id/onboarding"
+        android:name="com.ropa.app.feature.onboarding.OnboardingFragment"
+        android:label="@string/onboarding_title_1" />
+
+    <fragment
+        android:id="@+id/style_survey"
+        android:name="com.ropa.app.feature.onboarding.StyleSurveyFragment"
+        android:label="@string/survey_title" />
+
+    <!-- ===================== CATALOG DETAILS ===================== -->
+
+    <fragment
+        android:id="@+id/product_detail"
+        android:name="com.ropa.app.feature.product.ProductDetailFragment"
+        android:label="@string/product_title">
+        <argument
+            android:name="productId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/brand_profile"
+        android:name="com.ropa.app.feature.brand.BrandProfileFragment"
+        android:label="@string/brand_title">
+        <argument
+            android:name="brandId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/policy"
+        android:name="com.ropa.app.feature.brand.PolicyFragment"
+        android:label="@string/policy_title">
+        <argument
+            android:name="brandId"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="type"
+            app:argType="string"
+            android:defaultValue="shipping" />
+    </fragment>
+
+    <!-- ===================== AI TRY-ON ===================== -->
+
+    <fragment
+        android:id="@+id/ai_try_on"
+        android:name="com.ropa.app.feature.ai.AiTryOnFragment"
+        android:label="@string/ai_title">
+        <argument
+            android:name="productId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- ===================== COMPARE ===================== -->
+
+    <fragment
+        android:id="@+id/compare"
+        android:name="com.ropa.app.feature.compare.CompareFragment"
+        android:label="@string/compare_title" />
+
+    <!-- ===================== CHECKOUT / ORDERS ===================== -->
+
+    <fragment
+        android:id="@+id/checkout"
+        android:name="com.ropa.app.feature.checkout.CheckoutFragment"
+        android:label="@string/checkout_title" />
+
+    <fragment
+        android:id="@+id/order_confirmed"
+        android:name="com.ropa.app.feature.checkout.OrderConfirmedFragment"
+        android:label="@string/confirmed_title">
+        <argument
+            android:name="orderId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orders"
+        android:name="com.ropa.app.feature.orders.OrdersFragment"
+        android:label="@string/orders_title" />
+
+    <fragment
+        android:id="@+id/order_tracking"
+        android:name="com.ropa.app.feature.orders.OrderTrackingFragment"
+        android:label="@string/tracking_title">
+        <argument
+            android:name="orderId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

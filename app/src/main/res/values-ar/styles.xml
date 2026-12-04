@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ropa text appearances - Arabic/Cairo twins (Figma Typography node 4-3).
+  Same sizes as values/styles.xml (line-heights come from values-ar/dimens.xml);
+  only the family changes to Cairo. Styles are per-config resources, so the
+  full set is redeclared here.
+-->
+<resources>
+
+    <!-- ============ TYPE RAMP (Arabic) ============ -->
+
+    <style name="TextAppearance.Ropa.DisplayL" parent="">
+        <item name="android:fontFamily">@font/cairo_bold</item>
+        <item name="android:textSize">@dimen/text_display_l</item>
+        <item name="android:lineHeight">@dimen/text_display_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.DisplayM" parent="">
+        <item name="android:fontFamily">@font/cairo_bold</item>
+        <item name="android:textSize">@dimen/text_display_m</item>
+        <item name="android:lineHeight">@dimen/text_display_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H1" parent="">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">@dimen/text_h1</item>
+        <item name="android:lineHeight">@dimen/text_h1_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H2" parent="">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">@dimen/text_h2</item>
+        <item name="android:lineHeight">@dimen/text_h2_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H3" parent="">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">@dimen/text_h3</item>
+        <item name="android:lineHeight">@dimen/text_h3_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H4" parent="">
+        <item name="android:fontFamily">@font/cairo_medium</item>
+        <item name="android:textSize">@dimen/text_h4</item>
+        <item name="android:lineHeight">@dimen/text_h4_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.BodyL" parent="">
+        <item name="android:fontFamily">@font/cairo_regular</item>
+        <item name="android:textSize">@dimen/text_body_l</item>
+        <item name="android:lineHeight">@dimen/text_body_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.BodyM" parent="">
+        <item name="android:fontFamily">@font/cairo_regular</item>
+        <item name="android:textSize">@dimen/text_body_m</item>
+        <item name="android:lineHeight">@dimen/text_body_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.BodyS" parent="">
+        <item name="android:fontFamily">@font/cairo_regular</item>
+        <item name="android:textSize">@dimen/text_body_s</item>
+        <item name="android:lineHeight">@dimen/text_body_s_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.LabelL" parent="">
+        <item name="android:fontFamily">@font/cairo_medium</item>
+        <item name="android:textSize">@dimen/text_label_l</item>
+        <item name="android:lineHeight">@dimen/text_label_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.LabelM" parent="">
+        <item name="android:fontFamily">@font/cairo_medium</item>
+        <item name="android:textSize">@dimen/text_label_m</item>
+        <item name="android:lineHeight">@dimen/text_label_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.LabelS" parent="">
+        <item name="android:fontFamily">@font/cairo_medium</item>
+        <item name="android:textSize">@dimen/text_label_s</item>
+        <item name="android:lineHeight">@dimen/text_label_s_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.Caption" parent="">
+        <item name="android:fontFamily">@font/cairo_regular</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:lineHeight">@dimen/text_caption_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.ButtonL" parent="">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">@dimen/text_button_l</item>
+        <item name="android:lineHeight">@dimen/text_button_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.ButtonM" parent="">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">@dimen/text_button_m</item>
+        <item name="android:lineHeight">@dimen/text_button_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.ButtonS" parent="">
+        <item name="android:fontFamily">@font/cairo_semibold</item>
+        <item name="android:textSize">@dimen/text_button_s</item>
+        <item name="android:lineHeight">@dimen/text_button_s_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.Overline" parent="">
+        <item name="android:fontFamily">@font/cairo_medium</item>
+        <item name="android:textSize">@dimen/text_overline</item>
+        <item name="android:lineHeight">@dimen/text_overline_line</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+</resources>

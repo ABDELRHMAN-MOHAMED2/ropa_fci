@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Super Admin tabs (flows board 30:4564). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/sa_notifications"
+        android:icon="@drawable/icon_bell"
+        android:title="@string/nav_notifications" />
+    <item
+        android:id="@+id/sa_dashboard"
+        android:icon="@drawable/icon_grid"
+        android:title="@string/nav_dashboard" />
+    <item
+        android:id="@+id/sa_brands"
+        android:icon="@drawable/icon_tag"
+        android:title="@string/sa_brands_title" />
+    <item
+        android:id="@+id/sa_orders"
+        android:icon="@drawable/icon_package"
+        android:title="@string/nav_orders" />
+    <item
+        android:id="@+id/sa_account"
+        android:icon="@drawable/icon_user"
+        android:title="@string/nav_account" />
+</menu>

@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ropa text appearances - mirror of Figma Typography (node 4:3), Latin/Inter twins.
+  Arabic/Cairo twins live in values-ar/styles.xml (same sizes, Cairo family;
+  larger line-heights come from values-ar/dimens.xml automatically).
+-->
+<resources>
+
+    <!-- ============ TYPE RAMP ============ -->
+
+    <style name="TextAppearance.Ropa.DisplayL" parent="">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">@dimen/text_display_l</item>
+        <item name="android:lineHeight">@dimen/text_display_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.DisplayM" parent="">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">@dimen/text_display_m</item>
+        <item name="android:lineHeight">@dimen/text_display_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H1" parent="">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:textSize">@dimen/text_h1</item>
+        <item name="android:lineHeight">@dimen/text_h1_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H2" parent="">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:textSize">@dimen/text_h2</item>
+        <item name="android:lineHeight">@dimen/text_h2_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H3" parent="">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:textSize">@dimen/text_h3</item>
+        <item name="android:lineHeight">@dimen/text_h3_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.H4" parent="">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">@dimen/text_h4</item>
+        <item name="android:lineHeight">@dimen/text_h4_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.BodyL" parent="">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">@dimen/text_body_l</item>
+        <item name="android:lineHeight">@dimen/text_body_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.BodyM" parent="">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">@dimen/text_body_m</item>
+        <item name="android:lineHeight">@dimen/text_body_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.BodyS" parent="">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">@dimen/text_body_s</item>
+        <item name="android:lineHeight">@dimen/text_body_s_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.LabelL" parent="">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">@dimen/text_label_l</item>
+        <item name="android:lineHeight">@dimen/text_label_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.LabelM" parent="">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">@dimen/text_label_m</item>
+        <item name="android:lineHeight">@dimen/text_label_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.LabelS" parent="">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">@dimen/text_label_s</item>
+        <item name="android:lineHeight">@dimen/text_label_s_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.Caption" parent="">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:lineHeight">@dimen/text_caption_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.ButtonL" parent="">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:textSize">@dimen/text_button_l</item>
+        <item name="android:lineHeight">@dimen/text_button_l_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.ButtonM" parent="">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:textSize">@dimen/text_button_m</item>
+        <item name="android:lineHeight">@dimen/text_button_m_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.ButtonS" parent="">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:textSize">@dimen/text_button_s</item>
+        <item name="android:lineHeight">@dimen/text_button_s_line</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Ropa.Overline" parent="">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">@dimen/text_overline</item>
+        <item name="android:lineHeight">@dimen/text_overline_line</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- ============ SHAPES ============ -->
+
+    <style name="Shape.Ropa.None" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+
+    <style name="Shape.Ropa.Sm" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_sm</item>
+    </style>
+
+    <style name="Shape.Ropa.Md" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_md</item>
+    </style>
+
+    <style name="Shape.Ropa.Lg" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_lg</item>
+    </style>
+
+    <style name="Shape.Ropa.Xl" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_xl</item>
+    </style>
+
+    <style name="Shape.Ropa.Full" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_full</item>
+    </style>
+
+    <!-- ============ BUTTONS (Figma: 4 types x 3 sizes) ============ -->
+
+    <style name="Widget.Ropa.Button" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.ButtonM</item>
+        <item name="android:minHeight">@dimen/button_height_m</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">@dimen/space_24</item>
+        <item name="android:paddingEnd">@dimen/space_24</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">@dimen/space_8</item>
+        <!-- Figma buttons are always full-radius pills (36:77 instances). -->
+        <item name="cornerRadius">@dimen/radius_full</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.Ropa.Button.Primary" parent="Widget.Ropa.Button">
+        <item name="android:textColor">@color/btn_primary_text</item>
+        <item name="backgroundTint">@color/btn_primary_bg</item>
+        <item name="strokeColor">@android:color/transparent</item>
+        <item name="iconTint">@color/btn_primary_text</item>
+    </style>
+
+    <style name="Widget.Ropa.Button.Secondary" parent="Widget.Ropa.Button">
+        <item name="android:textColor">@color/btn_secondary_text</item>
+        <item name="backgroundTint">@color/btn_secondary_bg</item>
+        <item name="strokeColor">@color/btn_secondary_stroke</item>
+        <item name="strokeWidth">@dimen/stroke_1</item>
+        <item name="iconTint">@color/btn_secondary_text</item>
+    </style>
+
+    <style name="Widget.Ropa.Button.Tertiary" parent="Widget.Ropa.Button">
+        <item name="android:textColor">@color/btn_tertiary_text</item>
+        <item name="backgroundTint">@color/btn_tertiary_bg</item>
+        <item name="strokeColor">@android:color/transparent</item>
+        <item name="iconTint">@color/btn_tertiary_text</item>
+    </style>
+
+    <style name="Widget.Ropa.Button.Ghost" parent="Widget.Ropa.Button">
+        <item name="android:textColor">@color/btn_ghost_text</item>
+        <item name="backgroundTint">@color/btn_ghost_bg</item>
+        <item name="strokeColor">@android:color/transparent</item>
+        <item name="iconTint">@color/btn_ghost_text</item>
+    </style>
+
+    <!-- Outline pill (product detail actions: Compare / AI try-on, 195:210). -->
+    <style name="Widget.Ropa.Button.Outline" parent="Widget.Ropa.Button">
+        <item name="android:textColor">@color/brand_primary</item>
+        <item name="backgroundTint">@color/bg_surface</item>
+        <item name="strokeColor">@color/brand_primary</item>
+        <item name="strokeWidth">@dimen/stroke_1</item>
+        <item name="iconTint">@color/brand_primary</item>
+    </style>
+
+    <!-- Size variants: use as style on any type, e.g. style="@style/Widget.Ropa.Button.Primary.L" -->
+    <style name="Widget.Ropa.Button.Size.S" parent="Widget.Ropa.Button">
+        <item name="android:minHeight">@dimen/button_height_s</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.ButtonS</item>
+        <item name="android:paddingStart">@dimen/space_16</item>
+        <item name="android:paddingEnd">@dimen/space_16</item>
+    </style>
+
+    <style name="Widget.Ropa.Button.Size.M" parent="Widget.Ropa.Button">
+        <item name="android:minHeight">@dimen/button_height_m</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.ButtonM</item>
+    </style>
+
+    <style name="Widget.Ropa.Button.Size.L" parent="Widget.Ropa.Button">
+        <item name="android:minHeight">@dimen/button_height_l</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.ButtonL</item>
+    </style>
+
+    <!-- Segment of a segmented control (Figma "Segmented" 45:334). -->
+    <style name="Widget.Ropa.Segment" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.ButtonS</item>
+        <item name="android:textColor">@color/segment_text</item>
+        <item name="backgroundTint">@color/segment_bg</item>
+        <item name="android:minHeight">@dimen/segment_height</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingStart">@dimen/space_8</item>
+        <item name="android:paddingEnd">@dimen/space_8</item>
+        <item name="cornerRadius">@dimen/radius_full</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- Home category shortcut: 64dp circle + label (Figma 185:1286). -->
+    <style name="Widget.Ropa.CategoryShortcut" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:paddingTop">@dimen/space_4</item>
+        <item name="android:paddingBottom">@dimen/space_4</item>
+    </style>
+
+    <!-- ============ INPUTS (Figma: Input family) ============ -->
+
+    <style name="Widget.Ropa.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/bg_surface</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="boxStrokeWidthFocused">@dimen/stroke_2</item>
+        <item name="boxStrokeWidth">@dimen/stroke_1</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_md</item>
+        <item name="hintTextColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="errorTextColor">@color/feedback_error_text</item>
+        <item name="hintTextAppearance">@style/TextAppearance.Ropa.LabelM</item>
+        <item name="errorTextAppearance">@style/TextAppearance.Ropa.BodyS</item>
+        <item name="helperTextTextAppearance">@style/TextAppearance.Ropa.BodyS</item>
+        <item name="startIconTint">@color/text_secondary</item>
+        <item name="endIconTint">@color/text_secondary</item>
+        <item name="passwordToggleTint">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.Ropa.TextInputEditText" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.BodyL</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:minHeight">@dimen/input_height</item>
+        <item name="android:paddingStart">@dimen/space_16</item>
+        <item name="android:paddingEnd">@dimen/space_16</item>
+    </style>
+
+    <style name="Widget.Ropa.TextInputEditText.Password" parent="Widget.Ropa.TextInputEditText">
+        <item name="android:inputType">textPassword</item>
+        <item name="android:imeOptions">actionNext</item>
+    </style>
+
+    <!-- OTP boxes (4-digit code) -->
+    <style name="Widget.Ropa.Otp.Box" parent="Widget.AppCompat.EditText">
+        <item name="android:minHeight">@dimen/button_height_l</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.H2</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:padding">@dimen/space_8</item>
+        <item name="android:gravity">center</item>
+        <item name="android:inputType">number</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <!-- ============ CHIPS / BADGES ============ -->
+
+    <style name="Widget.Ropa.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">@dimen/stroke_1</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.LabelL</item>
+        <item name="chipMinHeight">@dimen/button_height_s</item>
+        <item name="chipCornerRadius">@dimen/radius_full</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <!-- Badge background in Material 3 follows colorError; the brand plum is
+         applied through badgeTextColor + the themed badge container color. -->
+    <style name="Widget.Ropa.Badge" parent="Widget.Material3.Badge">
+        <item name="badgeTextColor">@color/text_on_primary</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ropa.LabelS</item>
+    </style>
+
+    <!-- ============ CARDS ============ -->
+
+    <style name="Widget.Ropa.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/bg_surface</item>
+        <item name="cardCornerRadius">@dimen/radius_md</item>
+        <item name="cardElevation">@dimen/elevation_sm</item>
+        <item name="strokeColor">@color/cream_200</item>
+        <item name="strokeWidth">@dimen/stroke_1</item>
+        <item name="rippleColor">@color/plum_100</item>
+    </style>
+
+    <style name="Widget.Ropa.Card.Raised" parent="Widget.Ropa.Card">
+        <item name="cardElevation">@dimen/elevation_md</item>
+    </style>
+
+    <!-- ============ NAVIGATION ============ -->
+
+    <style name="Widget.Ropa.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/bg_surface</item>
+        <item name="itemIconTint">@color/nav_item_tint</item>
+        <item name="itemTextColor">@color/nav_item_tint</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.Ropa.LabelS</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.Ropa.LabelS</item>
+        <item name="itemIconSize">@dimen/icon_24</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Ropa.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/bg_default</item>
+        <item name="titleTextAppearance">@style/TextAppearance.Ropa.H4</item>
+        <item name="titleTextColor">@color/text_primary</item>
+        <item name="navigationIconTint">@color/text_primary</item>
+        <item name="contentInsetStartWithNavigation">0dp</item>
+    </style>
+
+    <!-- ============ PROGRESS ============ -->
+
+    <style name="Widget.Ropa.CircularProgress" parent="Widget.Material3.CircularProgressIndicator">
+        <item name="indicatorColor">@color/brand_primary</item>
+        <item name="trackColor">@color/plum_100</item>
+        <item name="indicatorSize">@dimen/icon_32</item>
+        <item name="strokeWidth">@dimen/stroke_2</item>
+    </style>
+
+    <style name="Widget.Ropa.LinearProgress" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="indicatorColor">@color/brand_primary</item>
+        <item name="trackColor">@color/plum_100</item>
+        <item name="trackCornerRadius">@dimen/radius_full</item>
+        <item name="indicatorTrackGapSize">0dp</item>
+    </style>
+
+</resources>

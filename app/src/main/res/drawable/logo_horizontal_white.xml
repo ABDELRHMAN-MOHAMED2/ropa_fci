@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ROPA horizontal lockup (white) - A-Folded-R kit, verbatim (never restyle). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="46dp"
+    android:viewportWidth="900"
+    android:viewportHeight="256">
+    <group>
+        <path
+            android:pathData="M48 224 V32 H132 C180 32 208 54 208 94 C208 132 180 156 136 156 H88 V224 Z M88 68 V120 H130 C155 120 168 112 168 94 C168 76 155 68 130 68 Z"
+            android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+        <path
+            android:pathData="M122 174 H168 L218 224 H166 Z"
+            android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    </group>
+    <group
+        android:translateX="268"
+        android:translateY="0"
+        android:scaleX="1"
+        android:scaleY="1">
+    <group>
+    <group
+        android:translateX="32"
+        android:translateY="53"
+        android:scaleX="1"
+        android:scaleY="1">
+    <group
+        android:translateX="0"
+        android:translateY="0"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:pathData="M0 150 V0 H62 C100 0 120 17 120 48 C120 79 100 97 62 97 H30 V150 Z M30 27 V71 H59 C80 71 90 64 90 49 C90 34 80 27 59 27 Z M56 111 H90 L129 150 H95 Z"
+            android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    </group>
+    <group
+        android:translateX="146"
+        android:translateY="0"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:pathData="M65 -3 C106 -3 130 26 130 75 C130 124 106 153 65 153 C24 153 0 124 0 75 C0 26 24 -3 65 -3 Z M65 26 C43 26 31 44 31 75 C31 106 43 124 65 124 C87 124 99 106 99 75 C99 44 87 26 65 26 Z"
+            android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    </group>
+    <group
+        android:translateX="303"
+        android:translateY="0"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:pathData="M0 150 V0 H60 C100 0 120 18 120 51 C120 84 100 102 60 102 H30 V150 Z M30 27 V75 H57 C80 75 90 67 90 51 C90 35 80 27 57 27 Z"
+            android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    </group>
+    <group
+        android:translateX="432"
+        android:translateY="0"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:pathData="M0 150 L51 0 H85 L136 150 H104 L94 119 H42 L32 150 Z M51 92 H85 L68 39 Z"
+            android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    </group>
+    </group>
+    </group>
+    </group>
+</vector>

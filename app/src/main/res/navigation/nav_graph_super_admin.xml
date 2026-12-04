@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Super Admin graph — Phase 4, derived from flows board 30-343:
+  main 30:4564 · dashboard 35:6784 · brand 35:6456 · orders 33:5573
+  requests 33:5409 · account 47:1911. Reuses the User design system.
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_super_admin"
+    app:startDestination="@id/sa_dashboard">
+
+    <!-- ===================== TABS ===================== -->
+    <fragment
+        android:id="@+id/sa_dashboard"
+        android:name="com.ropa.app.feature.superadmin.dashboard.SaDashboardFragment"
+        android:label="@string/nav_dashboard" />
+
+    <fragment
+        android:id="@+id/sa_brands"
+        android:name="com.ropa.app.feature.superadmin.brands.SaBrandsFragment"
+        android:label="@string/sa_brands_title" />
+
+    <fragment
+        android:id="@+id/sa_orders"
+        android:name="com.ropa.app.feature.superadmin.orders.SaOrdersFragment"
+        android:label="@string/nav_orders" />
+
+    <fragment
+        android:id="@+id/sa_notifications"
+        android:name="com.ropa.app.feature.superadmin.notifications.SaNotificationsFragment"
+        android:label="@string/nav_notifications" />
+
+    <fragment
+        android:id="@+id/sa_account"
+        android:name="com.ropa.app.feature.superadmin.account.SaAccountFragment"
+        android:label="@string/nav_account" />
+
+    <!-- ===================== BRANDS / REQUESTS ===================== -->
+    <fragment
+        android:id="@+id/sa_requests"
+        android:name="com.ropa.app.feature.superadmin.brands.SaRequestsFragment"
+        android:label="@string/sa_requests_title" />
+
+    <fragment
+        android:id="@+id/sa_add_brand"
+        android:name="com.ropa.app.feature.superadmin.brands.SaAddBrandFragment"
+        android:label="@string/sa_add_brand" />
+
+    <!-- ===================== ORDERS ===================== -->
+    <fragment
+        android:id="@+id/sa_order_detail"
+        android:name="com.ropa.app.feature.superadmin.orders.SaOrderDetailFragment"
+        android:label="@string/sa_order_override">
+        <argument
+            android:name="orderId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/order_tracking"
+        android:name="com.ropa.app.feature.orders.OrderTrackingFragment"
+        android:label="@string/tracking_title">
+        <argument
+            android:name="orderId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- ===================== DASHBOARD DETAILS ===================== -->
+    <fragment
+        android:id="@+id/sa_finance"
+        android:name="com.ropa.app.feature.superadmin.dashboard.SaFinanceFragment"
+        android:label="@string/sa_finance" />
+
+    <fragment
+        android:id="@+id/sa_catalog"
+        android:name="com.ropa.app.feature.superadmin.dashboard.SaCatalogFragment"
+        android:label="@string/sa_catalog" />
+
+    <fragment
+        android:id="@+id/sa_ai_usage"
+        android:name="com.ropa.app.feature.superadmin.dashboard.SaAiUsageFragment"
+        android:label="@string/sa_ai_usage" />
+
+    <fragment
+        android:id="@+id/sa_settings"
+        android:name="com.ropa.app.feature.superadmin.account.SaSettingsFragment"
+        android:label="@string/sa_settings" />
+
+    <!-- ===================== SHARED DESTINATIONS ===================== -->
+    <fragment
+        android:id="@+id/brand_profile"
+        android:name="com.ropa.app.feature.brand.BrandProfileFragment"
+        android:label="@string/brand_title">
+        <argument
+            android:name="brandId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/product_detail"
+        android:name="com.ropa.app.feature.product.ProductDetailFragment"
+        android:label="@string/product_title">
+        <argument
+            android:name="productId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/policy"
+        android:name="com.ropa.app.feature.brand.PolicyFragment"
+        android:label="@string/policy_title">
+        <argument
+            android:name="brandId"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="type"
+            app:argType="string"
+            android:defaultValue="shipping" />
+    </fragment>
+</navigation>

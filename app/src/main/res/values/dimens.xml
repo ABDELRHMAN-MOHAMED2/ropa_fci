@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ropa dimens - mirror of Figma Foundations scales (node 4:2):
+  spacing 4/8 grid, radius, stroke, elevation, breakpoints.
+  Typography sizes live here too (latin values; values-ar/dimens.xml
+  overrides line-heights + sizes where the Arabic twin differs).
+-->
+<resources>
+
+    <!-- ===================== SPACING (4/8 grid) ===================== -->
+    <dimen name="space_0">0dp</dimen>
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_9">9dp</dimen>
+    <dimen name="space_11">11dp</dimen>
+    <dimen name="compare_col_width">140dp</dimen>
+    <dimen name="compare_label_width">72dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="space_64">64dp</dimen>
+    <dimen name="space_80">80dp</dimen>
+
+    <!-- Screen gutter (mobile pattern: 16dp @375) -->
+    <dimen name="screen_gutter">16dp</dimen>
+
+    <!-- ===================== RADIUS ===================== -->
+    <dimen name="radius_none">0dp</dimen>
+    <dimen name="radius_sm">4dp</dimen>
+    <dimen name="radius_md">8dp</dimen>
+    <dimen name="radius_lg">12dp</dimen>
+    <dimen name="radius_xl">16dp</dimen>
+    <dimen name="radius_full">9999dp</dimen>
+
+    <!-- ===================== STROKE ===================== -->
+    <dimen name="stroke_1">1dp</dimen>
+    <dimen name="stroke_2">2dp</dimen>
+
+    <!-- ===================== ELEVATION (plum-tinted shadows) ===================== -->
+    <dimen name="elevation_sm">1dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">10dp</dimen>
+
+    <!-- ===================== SIZES ===================== -->
+    <dimen name="icon_24">24dp</dimen>
+    <dimen name="icon_16">16dp</dimen>
+    <dimen name="icon_20">20dp</dimen>
+    <dimen name="icon_32">32dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="bottom_bar_height">64dp</dimen>
+    <dimen name="top_bar_height">56dp</dimen>
+    <dimen name="button_height_s">32dp</dimen>
+    <dimen name="button_height_m">44dp</dimen>
+    <dimen name="button_height_l">52dp</dimen>
+    <dimen name="input_height">52dp</dimen>
+    <dimen name="avatar_40">40dp</dimen>
+    <dimen name="avatar_56">56dp</dimen>
+    <dimen name="product_card_width">164dp</dimen>
+    <dimen name="product_card_image_height">180dp</dimen>
+    <dimen name="product_card_image_height_list">96dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+
+    <!-- ===================== TYPOGRAPHY (Latin / default) ===================== -->
+    <dimen name="text_display_l">56sp</dimen>
+    <dimen name="text_display_l_line">64dp</dimen>
+    <dimen name="text_display_m">40sp</dimen>
+    <dimen name="text_display_m_line">48dp</dimen>
+    <dimen name="text_h1">32sp</dimen>
+    <dimen name="text_h1_line">40dp</dimen>
+    <dimen name="text_h2">24sp</dimen>
+    <dimen name="text_h2_line">30dp</dimen>
+    <dimen name="text_h3">20sp</dimen>
+    <dimen name="text_h3_line">26dp</dimen>
+    <dimen name="text_h4">18sp</dimen>
+    <dimen name="text_h4_line">24dp</dimen>
+    <dimen name="text_body_l">16sp</dimen>
+    <dimen name="text_body_l_line">24dp</dimen>
+    <dimen name="text_body_m">14sp</dimen>
+    <dimen name="text_body_m_line">20dp</dimen>
+    <dimen name="text_body_s">12sp</dimen>
+    <dimen name="text_body_s_line">16dp</dimen>
+    <dimen name="text_label_l">14sp</dimen>
+    <dimen name="text_label_l_line">16dp</dimen>
+    <dimen name="text_label_m">12sp</dimen>
+    <dimen name="text_label_m_line">16dp</dimen>
+    <dimen name="text_label_s">11sp</dimen>
+    <dimen name="text_label_s_line">14dp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_caption_line">16dp</dimen>
+    <dimen name="text_button_l">16sp</dimen>
+    <dimen name="text_button_l_line">20dp</dimen>
+    <dimen name="text_button_m">14sp</dimen>
+    <dimen name="text_button_m_line">16dp</dimen>
+    <dimen name="text_button_s">12sp</dimen>
+    <dimen name="text_button_s_line">16dp</dimen>
+    <dimen name="text_overline">11sp</dimen>
+    <dimen name="text_overline_line">14dp</dimen>
+    <dimen name="overline_tracking_em">0.08</dimen>
+
+    <!-- Half-steps used by components (card padding, icon insets) -->
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_7">7dp</dimen>
+    <dimen name="space_10">10dp</dimen>
+    <dimen name="space_14">14dp</dimen>
+    <dimen name="space_18">18dp</dimen>
+
+    <!-- Component sizes (mobile patterns 4-5) -->
+    <dimen name="app_bar_height">56dp</dimen>
+    <dimen name="search_bar_height">48dp</dimen>
+    <dimen name="category_circle">64dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="step_dot">8dp</dimen>
+    <dimen name="onboarding_dot_active_width">24dp</dimen>
+    <dimen name="segment_height">36dp</dimen>
+
+</resources>

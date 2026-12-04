@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Admin order review (flows 16:4777 / 16:4812). -->
+<com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/stateful"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_default">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/space_24">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/app_bar_height"
+                android:background="@drawable/bg_app_bar"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingEnd="@dimen/space_8">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/admin_order_review"
+                    android:textAppearance="@style/TextAppearance.Ropa.H3"
+                    android:textColor="@color/text_primary" />
+
+                <ImageButton
+                    android:id="@+id/btn_back"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/action_back"
+                    android:padding="@dimen/space_10"
+                    android:src="@drawable/icon_arrow_left" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingTop="@dimen/space_16"
+                android:paddingEnd="@dimen/screen_gutter">
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Ropa.Card.Raised"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/space_16">
+
+                        <TextView
+                            android:id="@+id/text_number"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Ropa.H3"
+                            android:textColor="@color/text_primary"
+                            tools:text="Order #2481" />
+
+                        <TextView
+                            android:id="@+id/text_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_8"
+                            android:background="@drawable/bg_status_default"
+                            android:paddingStart="@dimen/space_11"
+                            android:paddingTop="@dimen/space_4"
+                            android:paddingEnd="@dimen/space_11"
+                            android:paddingBottom="@dimen/space_4"
+                            android:textAppearance="@style/TextAppearance.Ropa.LabelS"
+                            tools:text="Pending" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="@dimen/space_12"
+                            android:background="@drawable/bg_divider" />
+
+                        <TextView
+                            android:id="@+id/text_address"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_12"
+                            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                            android:textColor="@color/text_secondary"
+                            tools:text="Sheikh Zayed, Giza" />
+
+                        <TextView
+                            android:id="@+id/text_payment"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_4"
+                            android:textAppearance="@style/TextAppearance.Ropa.BodyS"
+                            android:textColor="@color/text_secondary"
+                            tools:text="Cash on delivery" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginTop="@dimen/space_12"
+                            android:background="@drawable/bg_divider" />
+
+                        <TextView
+                            android:id="@+id/text_items"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_12"
+                            android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                            android:textColor="@color/text_primary"
+                            tools:text="Dress × 1 · EGP 699.00" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_12"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/cart_total"
+                                android:textAppearance="@style/TextAppearance.Ropa.H4"
+                                android:textColor="@color/text_primary" />
+
+                            <Space
+                                android:layout_width="0dp"
+                                android:layout_height="1dp"
+                                android:layout_weight="1" />
+
+                            <TextView
+                                android:id="@+id/text_total"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.Ropa.H3"
+                                android:textColor="@color/text_primary"
+                                tools:text="EGP 2,547.00" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_next"
+                    style="@style/Widget.Ropa.Button.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:minHeight="@dimen/button_height_l"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonL" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_track"
+                    style="@style/Widget.Ropa.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:minHeight="@dimen/button_height_l"
+                    android:text="@string/orders_track"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonL" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</com.ropa.app.core.ui.StatefulLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Outlined input stroke: focus ring = brand/primary, default = border/default. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/border_default" android:state_enabled="false" />
+    <item android:color="@color/focus_ring" android:state_focused="true" />
+    <item android:color="@color/border_default" />
+</selector>

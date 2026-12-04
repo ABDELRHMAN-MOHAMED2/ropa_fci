@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Admin size guide document (flow 13:4183 / sticky 18:5569). -->
+<com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/stateful"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_default">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/app_bar_height"
+                android:background="@drawable/bg_app_bar"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingEnd="@dimen/space_8">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/admin_size_guide"
+                    android:textAppearance="@style/TextAppearance.Ropa.H3"
+                    android:textColor="@color/text_primary" />
+
+                <ImageButton
+                    android:id="@+id/btn_back"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/action_back"
+                    android:padding="@dimen/space_10"
+                    android:src="@drawable/icon_arrow_left" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/screen_gutter"
+                android:paddingTop="@dimen/space_16"
+                android:paddingEnd="@dimen/screen_gutter"
+                android:paddingBottom="@dimen/space_24">
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Ropa.Card.Raised"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="@dimen/space_4"
+                        android:padding="@dimen/space_16"
+                        android:text="@string/admin_size_guide_body"
+                        android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                        android:textColor="@color/text_secondary" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:text="@string/admin_exchanges"
+                    android:textAppearance="@style/TextAppearance.Ropa.H4"
+                    android:textColor="@color/text_primary" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Ropa.Card.Raised"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="@dimen/space_4"
+                        android:padding="@dimen/space_16"
+                        android:text="@string/policy_body_returns"
+                        android:textAppearance="@style/TextAppearance.Ropa.BodyM"
+                        android:textColor="@color/text_secondary" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_edit_returns"
+                    style="@style/Widget.Ropa.Button.Outline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_16"
+                    android:minHeight="@dimen/button_height_m"
+                    android:text="@string/admin_policies_edit"
+                    android:textAppearance="@style/TextAppearance.Ropa.ButtonM" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</com.ropa.app.core.ui.StatefulLayout>

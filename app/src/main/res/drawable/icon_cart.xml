@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- cart - Figma Icon component (node 27:85), 24px grid, 2px stroke. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M3 4H5L7.4 15.2C7.49224 15.6053 7.72192 15.9662 8.05003 16.2214C8.37814 16.4766 8.78446 16.6104 9.2 16.6H18.1C18.5155 16.6104 18.9219 16.4766 19.25 16.2214C19.5781 15.9662 19.8078 15.6053 19.9 15.2L21.5 8H6"
+        android:fillColor="#00000000"
+        android:strokeColor="#572C43"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10.9 20C10.9 20.7732 10.2732 21.4 9.5 21.4C8.7268 21.4 8.1 20.7732 8.1 20C8.1 19.2268 8.7268 18.6 9.5 18.6C10.2732 18.6 10.9 19.2268 10.9 20Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#572C43"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M18.9 20C18.9 20.7732 18.2732 21.4 17.5 21.4C16.7268 21.4 16.1 20.7732 16.1 20C16.1 19.2268 16.7268 18.6 17.5 18.6C18.2732 18.6 18.9 19.2268 18.9 20Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#572C43"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

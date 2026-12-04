@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Brand-owner (Admin) graph — Phase 3.
+  Tabs from flows 13:3899, dashboard features from 13:4016,
+  account settings from 18:5122. Screens are derived from the same User
+  design system (no Admin mocks exist in the design file).
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_admin"
+    app:startDestination="@id/admin_dashboard">
+
+    <!-- ===================== TABS ===================== -->
+    <fragment
+        android:id="@+id/admin_dashboard"
+        android:name="com.ropa.app.feature.admin.dashboard.AdminDashboardFragment"
+        android:label="@string/nav_dashboard" />
+
+    <fragment
+        android:id="@+id/admin_discover"
+        android:name="com.ropa.app.feature.admin.discover.AdminDiscoverFragment"
+        android:label="@string/nav_discover" />
+
+    <fragment
+        android:id="@+id/admin_notifications"
+        android:name="com.ropa.app.feature.admin.notifications.AdminNotificationsFragment"
+        android:label="@string/nav_notifications" />
+
+    <fragment
+        android:id="@+id/admin_wallet"
+        android:name="com.ropa.app.feature.admin.wallet.AdminWalletFragment"
+        android:label="@string/nav_wallet" />
+
+    <fragment
+        android:id="@+id/admin_account"
+        android:name="com.ropa.app.feature.admin.account.AdminAccountFragment"
+        android:label="@string/nav_account" />
+
+    <!-- ===================== DASHBOARD DETAILS ===================== -->
+    <fragment
+        android:id="@+id/admin_products"
+        android:name="com.ropa.app.feature.admin.products.AdminProductsFragment"
+        android:label="@string/admin_products" />
+
+    <fragment
+        android:id="@+id/admin_requests"
+        android:name="com.ropa.app.feature.admin.products.AdminProductsFragment"
+        android:label="@string/nav_requests">
+        <argument
+            android:name="pendingOnly"
+            app:argType="boolean"
+            android:defaultValue="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/admin_product_editor"
+        android:name="com.ropa.app.feature.admin.products.AdminProductEditorFragment"
+        android:label="@string/admin_product_editor_new">
+        <argument
+            android:name="productId"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="pending"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/admin_orders"
+        android:name="com.ropa.app.feature.admin.orders.AdminOrdersFragment"
+        android:label="@string/nav_orders">
+        <argument
+            android:name="statusFilter"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/admin_order_review"
+        android:name="com.ropa.app.feature.admin.orders.AdminOrderReviewFragment"
+        android:label="@string/admin_order_review">
+        <argument
+            android:name="orderId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/order_tracking"
+        android:name="com.ropa.app.feature.orders.OrderTrackingFragment"
+        android:label="@string/tracking_title">
+        <argument
+            android:name="orderId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/admin_analysis"
+        android:name="com.ropa.app.feature.admin.analysis.AdminAnalysisFragment"
+        android:label="@string/admin_analysis" />
+
+    <fragment
+        android:id="@+id/admin_policies"
+        android:name="com.ropa.app.feature.admin.account.AdminPoliciesFragment"
+        android:label="@string/brand_policies" />
+
+    <fragment
+        android:id="@+id/admin_size_guide"
+        android:name="com.ropa.app.feature.admin.account.AdminSizeGuideFragment"
+        android:label="@string/admin_size_guide" />
+
+    <fragment
+        android:id="@+id/policy"
+        android:name="com.ropa.app.feature.brand.PolicyFragment"
+        android:label="@string/policy_title">
+        <argument
+            android:name="brandId"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="type"
+            app:argType="string"
+            android:defaultValue="shipping" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/brand_profile"
+        android:name="com.ropa.app.feature.brand.BrandProfileFragment"
+        android:label="@string/brand_title">
+        <argument
+            android:name="brandId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/product_detail"
+        android:name="com.ropa.app.feature.product.ProductDetailFragment"
+        android:label="@string/product_title">
+        <argument
+            android:name="productId"
+            app:argType="string" />
+    </fragment>
+</navigation>

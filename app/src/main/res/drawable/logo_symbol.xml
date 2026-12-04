@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ROPA symbol - A-Folded-R kit, verbatim (never restyle). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    <group>
+        <path
+            android:pathData="M48 224 V32 H132 C180 32 208 54 208 94 C208 132 180 156 136 156 H88 V224 Z M88 68 V120 H130 C155 120 168 112 168 94 C168 76 155 68 130 68 Z"
+            android:fillColor="#572C43" android:fillType="evenOdd" />
+        <path
+            android:pathData="M122 174 H168 L218 224 H166 Z"
+            android:fillColor="#572C43" android:fillType="evenOdd" />
+    </group>
+</vector>
