@@ -84,10 +84,12 @@
                 android:orientation="vertical">
 
                 <ImageView
-                    android:layout_width="56dp"
-                    android:layout_height="56dp"
+                    android:id="@+id/image_illustration"
+                    android:layout_width="240dp"
+                    android:layout_height="200dp"
                     android:contentDescription="@null"
                     android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
                     android:src="@drawable/icon_image" />
 
                 <TextView

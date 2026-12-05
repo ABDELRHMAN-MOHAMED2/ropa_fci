@@ -86,15 +86,6 @@
                             android:layout_weight="1"
                             android:tag="women"
                             android:text="@string/survey_gender_women" />
-
-                        <com.google.android.material.button.MaterialButton
-                            android:id="@+id/gender_unisex"
-                            style="@style/Widget.Ropa.Segment"
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:tag="unisex"
-                            android:text="@string/survey_gender_unisex" />
                     </com.google.android.material.button.MaterialButtonToggleGroup>
                 </LinearLayout>
 

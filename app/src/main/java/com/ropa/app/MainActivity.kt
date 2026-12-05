@@ -142,7 +142,7 @@ class MainActivity : AppCompatActivity() {
             R.navigation.nav_graph_super_admin to Tabs(
                 R.menu.menu_super_admin,
                 listOf(
-                    R.id.sa_notifications, R.id.sa_dashboard, R.id.sa_brands,
+                    R.id.sa_dashboard, R.id.sa_brands,
                     R.id.sa_orders, R.id.sa_account,
                 ),
             ),

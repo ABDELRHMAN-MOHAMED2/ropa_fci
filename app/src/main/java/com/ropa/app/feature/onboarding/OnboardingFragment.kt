@@ -10,6 +10,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.navigation.fragment.findNavController
+import coil.load
 import com.ropa.app.R
 import com.ropa.app.databinding.FragmentOnboardingBinding
 import dagger.hilt.android.AndroidEntryPoint
@@ -60,6 +61,16 @@ class OnboardingFragment : Fragment() {
             0 -> R.string.onboarding_title_1 to R.string.onboarding_desc_1
             1 -> R.string.onboarding_title_2 to R.string.onboarding_desc_2
             else -> R.string.onboarding_title_3 to R.string.onboarding_desc_3
+        }
+        val imageUrl = when (state.page) {
+            0 -> "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80"
+            1 -> "https://images.unsplash.com/photo-1483985988635-76728e1935b8?auto=format&fit=crop&w=800&q=80"
+            else -> "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+        }
+        binding.imageIllustration.load(imageUrl) {
+            crossfade(true)
+            placeholder(R.drawable.icon_image)
+            error(R.drawable.icon_image)
         }
         binding.textTitle.setText(title)
         binding.textDesc.setText(desc)

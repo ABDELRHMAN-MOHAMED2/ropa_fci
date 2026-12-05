@@ -39,6 +39,7 @@ class AccountFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        binding.stateful.showContent()
         binding.btnBack.setOnClickListener { findNavController().navigateUp() }
         binding.rowOrders.setOnClickListener { viewModel.onOrdersClick() }
         binding.rowStyle.setOnClickListener { viewModel.onStyleClick() }

@@ -45,8 +45,7 @@ class StyleSurveyFragment : Fragment() {
             if (!isChecked) return@addOnButtonCheckedListener
             val tag = when (checkedId) {
                 R.id.gender_men -> "men"
-                R.id.gender_women -> "women"
-                else -> "unisex"
+                else -> "women"
             }
             viewModel.setGender(tag)
         }
@@ -102,8 +101,7 @@ class StyleSurveyFragment : Fragment() {
         // Restore selections after rotation.
         val genderId = when (state.gender) {
             "men" -> R.id.gender_men
-            "women" -> R.id.gender_women
-            else -> R.id.gender_unisex
+            else -> R.id.gender_women
         }
         if (binding.genderGroup.checkedButtonId != genderId) binding.genderGroup.check(genderId)
 

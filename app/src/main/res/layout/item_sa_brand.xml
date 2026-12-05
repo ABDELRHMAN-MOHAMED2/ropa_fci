@@ -84,7 +84,10 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="@dimen/space_6"
                 android:layout_weight="1"
+                android:maxLines="1"
                 android:minHeight="@dimen/button_height_s"
+                android:paddingStart="@dimen/space_8"
+                android:paddingEnd="@dimen/space_8"
                 android:text="@string/sa_approve"
                 android:textAppearance="@style/TextAppearance.Ropa.ButtonS" />
 
@@ -95,7 +98,10 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="@dimen/space_6"
                 android:layout_weight="1"
+                android:maxLines="1"
                 android:minHeight="@dimen/button_height_s"
+                android:paddingStart="@dimen/space_8"
+                android:paddingEnd="@dimen/space_8"
                 android:text="@string/sa_suspend"
                 android:textAppearance="@style/TextAppearance.Ropa.ButtonS" />
 
@@ -105,7 +111,10 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:maxLines="1"
                 android:minHeight="@dimen/button_height_s"
+                android:paddingStart="@dimen/space_8"
+                android:paddingEnd="@dimen/space_8"
                 android:text="@string/sa_feature"
                 android:textAppearance="@style/TextAppearance.Ropa.ButtonS" />
         </LinearLayout>

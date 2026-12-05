@@ -13,6 +13,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import javax.inject.Inject
@@ -73,6 +74,11 @@ class ListingViewModel @Inject constructor(
     private var lastProducts: List<ProductEntity> = emptyList()
 
     init {
+        viewModelScope.launch {
+            if (catalogRepository.observeProducts().first().isEmpty()) {
+                catalogRepository.refresh()
+            }
+        }
         viewModelScope.launch {
             combine(
                 catalogRepository.observeProducts(),
