@@ -4,6 +4,8 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.ImageView
+import com.ropa.app.core.util.loadProductImage
 import android.widget.ImageButton
 import android.widget.TextView
 import androidx.fragment.app.Fragment
@@ -92,12 +94,16 @@ class CompareFragment : Fragment() {
         val categories = intArrayOf(R.id.category_1, R.id.category_2, R.id.category_3)
         val buys = intArrayOf(R.id.buy_1, R.id.buy_2, R.id.buy_3)
 
+        val images = intArrayOf(R.id.image_product_1, R.id.image_product_2, R.id.image_product_3)
+
         for (i in 0..2) {
             val col = binding.root.findViewById<MaterialCardView>(cols[i])
             val product = products.getOrNull(i)
             col.visibility = if (product == null) View.GONE else View.VISIBLE
             if (product == null) continue
 
+            binding.root.findViewById<ImageView>(images[i])
+                .loadProductImage(product.imageUrls.firstOrNull { it.isNotBlank() })
             binding.root.findViewById<TextView>(names[i]).text = product.name
             binding.root.findViewById<TextView>(brands[i]).text = product.brandName
             binding.root.findViewById<TextView>(prices[i]).setEgp(product.priceEgp)

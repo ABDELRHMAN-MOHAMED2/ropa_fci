@@ -1,6 +1,8 @@
 package com.ropa.app.feature.home
 
 import android.os.Bundle
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -65,13 +67,14 @@ class HomeFragment : Fragment() {
 
         binding.inputSearch.setOnEditorActionListener { _, actionId, _ ->
             if (actionId == android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH) {
-                viewModel.onSearch(binding.inputSearch.text?.toString().orEmpty())
-                binding.inputSearch.clearFocus()
+                submitSearch()
                 true
             } else {
                 false
             }
         }
+
+        binding.btnSearch.setOnClickListener { submitSearch() }
 
         binding.btnCart.setOnClickListener { viewModel.onCartClick() }
         binding.btnNotifications.setOnClickListener {
@@ -160,6 +163,13 @@ class HomeFragment : Fragment() {
             HomeViewModel.Event.RefreshError ->
                 Snackbar.make(binding.root, R.string.error_generic, Snackbar.LENGTH_LONG).show()
         }
+    }
+
+    private fun submitSearch() {
+        viewModel.onSearch(binding.inputSearch.text?.toString().orEmpty())
+        ViewCompat.getWindowInsetsController(binding.inputSearch)
+            ?.hide(WindowInsetsCompat.Type.ime())
+        binding.inputSearch.clearFocus()
     }
 
     override fun onDestroyView() {

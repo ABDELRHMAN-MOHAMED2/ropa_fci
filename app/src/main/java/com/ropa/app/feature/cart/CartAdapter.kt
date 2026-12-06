@@ -5,6 +5,7 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
+import com.ropa.app.core.util.loadProductImage
 import com.ropa.app.R
 import com.ropa.app.core.util.setEgp
 import com.ropa.app.data.local.CartItemEntity
@@ -31,6 +32,7 @@ class CartAdapter(
     ) : RecyclerView.ViewHolder(binding.root) {
 
         fun bind(item: CartItemEntity) {
+            binding.imageProduct.loadProductImage(item.imageUrl)
             val ctx = binding.root.context
             binding.textBrand.text = item.brandName
             binding.textName.text = item.name

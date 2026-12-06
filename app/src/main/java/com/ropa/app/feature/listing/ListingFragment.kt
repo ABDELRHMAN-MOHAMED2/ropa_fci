@@ -1,6 +1,8 @@
 package com.ropa.app.feature.listing
 
 import android.os.Bundle
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -66,6 +68,14 @@ class ListingFragment : Fragment() {
             val id = checkedIds.firstOrNull() ?: return@setOnCheckedStateChangeListener
             val tag = binding.chipGroup.findViewById<View>(id)?.tag?.toString().orEmpty()
             viewModel.onCategorySelected(tag)
+        }
+
+        binding.btnSearch.setOnClickListener { submitSearch() }
+        binding.inputSearch.setOnEditorActionListener { _, actionId, _ ->
+            if (actionId == android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH) {
+                submitSearch()
+                true
+            } else false
         }
 
         binding.btnFilter.setOnClickListener { viewModel.onOpenFilters() }
@@ -172,6 +182,13 @@ class ListingFragment : Fragment() {
             ListingViewModel.Event.OpenFilters ->
                 FiltersBottomSheet().show(childFragmentManager, TAG_FILTERS)
         }
+    }
+
+    private fun submitSearch() {
+        viewModel.onQueryChanged(binding.inputSearch.text?.toString().orEmpty())
+        ViewCompat.getWindowInsetsController(binding.inputSearch)
+            ?.hide(WindowInsetsCompat.Type.ime())
+        binding.inputSearch.clearFocus()
     }
 
     override fun onDestroyView() {

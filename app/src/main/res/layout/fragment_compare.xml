@@ -110,8 +110,9 @@
                                 android:layout_height="140dp"
                                 android:background="@drawable/bg_image_placeholder">
                                 <ImageView
-                                    android:layout_width="@dimen/icon_24"
-                                    android:layout_height="@dimen/icon_24"
+                                    android:id="@+id/image_product_1"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
                                     android:layout_gravity="center"
                                     android:contentDescription="@null"
                                     android:importantForAccessibility="no"
@@ -161,8 +162,9 @@
                                 android:layout_height="140dp"
                                 android:background="@drawable/bg_image_placeholder">
                                 <ImageView
-                                    android:layout_width="@dimen/icon_24"
-                                    android:layout_height="@dimen/icon_24"
+                                    android:id="@+id/image_product_2"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
                                     android:layout_gravity="center"
                                     android:contentDescription="@null"
                                     android:importantForAccessibility="no"
@@ -210,8 +212,9 @@
                                 android:layout_height="140dp"
                                 android:background="@drawable/bg_image_placeholder">
                                 <ImageView
-                                    android:layout_width="@dimen/icon_24"
-                                    android:layout_height="@dimen/icon_24"
+                                    android:id="@+id/image_product_3"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
                                     android:layout_gravity="center"
                                     android:contentDescription="@null"
                                     android:importantForAccessibility="no"

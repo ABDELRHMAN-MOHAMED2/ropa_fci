@@ -112,6 +112,7 @@
                         android:gravity="center_vertical"
                         android:hint="@string/search_hint"
                         android:imeOptions="actionSearch"
+                        android:singleLine="true"
                         android:inputType="text"
                         android:maxLines="1"
                         android:paddingStart="@dimen/space_16"
@@ -120,13 +121,14 @@
                         android:textColor="@color/text_primary"
                         android:textColorHint="@color/text_disabled" />
 
-                    <ImageView
-                        android:layout_width="@dimen/icon_20"
-                        android:layout_height="@dimen/icon_20"
+                    <ImageButton
+                        android:id="@+id/btn_search"
+                        android:layout_width="@dimen/space_48"
+                        android:layout_height="match_parent"
                         android:layout_gravity="center_vertical|end"
-                        android:layout_marginEnd="@dimen/space_16"
-                        android:contentDescription="@null"
-                        android:importantForAccessibility="no"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:padding="@dimen/space_12"
+                        android:contentDescription="@string/nav_search"
                         android:src="@drawable/icon_search" />
                 </FrameLayout>
 

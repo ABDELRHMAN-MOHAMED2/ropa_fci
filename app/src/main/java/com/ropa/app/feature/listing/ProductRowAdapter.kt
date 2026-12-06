@@ -5,6 +5,7 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
+import com.ropa.app.core.util.loadProductImage
 import com.ropa.app.R
 import com.ropa.app.core.util.setEgp
 import com.ropa.app.data.local.ProductEntity
@@ -40,6 +41,7 @@ class ProductRowAdapter(
     ) : RecyclerView.ViewHolder(binding.root) {
 
         fun bind(product: ProductEntity) {
+            binding.imageProduct.loadProductImage(product.imageUrls.firstOrNull { it.isNotBlank() })
             val ctx = binding.root.context
             binding.textBrand.text = product.brandName.ifBlank { ctx.getString(R.string.app_name) }
             binding.textName.text = product.name

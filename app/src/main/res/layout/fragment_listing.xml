@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Search / listing (Figma 185:1402): app bar, search, chip row + filter
      button, sort row and the vertical product list. -->
-<com.ropa.app.core.ui.StatefulLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/stateful"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/bg_default">
@@ -80,6 +79,7 @@
                     android:gravity="center_vertical"
                     android:hint="@string/search_hint"
                     android:imeOptions="actionSearch"
+                    android:singleLine="true"
                     android:inputType="text"
                     android:maxLines="1"
                     android:paddingStart="@dimen/space_16"
@@ -88,13 +88,14 @@
                     android:textColor="@color/text_primary"
                     android:textColorHint="@color/text_disabled" />
 
-                <ImageView
-                    android:layout_width="@dimen/icon_20"
-                    android:layout_height="@dimen/icon_20"
+                <ImageButton
+                    android:id="@+id/btn_search"
+                    android:layout_width="@dimen/space_48"
+                    android:layout_height="match_parent"
                     android:layout_gravity="center_vertical|end"
-                    android:layout_marginEnd="@dimen/space_16"
-                    android:contentDescription="@null"
-                    android:importantForAccessibility="no"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:padding="@dimen/space_12"
+                    android:contentDescription="@string/nav_search"
                     android:src="@drawable/icon_search" />
             </FrameLayout>
 
@@ -209,15 +210,21 @@
                     tools:text="Sort: Newest" />
             </LinearLayout>
 
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/recycler_products"
+            <com.ropa.app.core.ui.StatefulLayout
+                android:id="@+id/stateful"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
-                android:layout_weight="1"
-                android:clipToPadding="false"
-                android:paddingBottom="@dimen/space_24"
-                tools:itemCount="6"
-                tools:listitem="@layout/item_product_row" />
+                android:layout_weight="1">
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recycler_products"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    android:clipToPadding="false"
+                    android:paddingBottom="@dimen/space_24"
+                    tools:itemCount="6"
+                    tools:listitem="@layout/item_product_row" />
+            </com.ropa.app.core.ui.StatefulLayout>
         </LinearLayout>
     </LinearLayout>
-</com.ropa.app.core.ui.StatefulLayout>
+</FrameLayout>

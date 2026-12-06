@@ -14,6 +14,7 @@ import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.chip.Chip
 import com.google.android.material.snackbar.Snackbar
+import com.ropa.app.core.util.loadProductImage
 import com.ropa.app.R
 import com.ropa.app.core.util.UiState
 import com.ropa.app.core.util.setEgp
@@ -98,6 +99,7 @@ class ProductDetailFragment : Fragment() {
 
         val product = (state.ui as? UiState.Success)?.data ?: return
 
+        binding.imageProduct.loadProductImage(product.imageUrls.firstOrNull { it.isNotBlank() })
         binding.textBrand.text = product.brandName
         binding.textName.text = product.name
         binding.textPrice.setEgp(product.priceEgp)

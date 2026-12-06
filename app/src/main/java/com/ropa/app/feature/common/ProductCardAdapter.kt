@@ -2,11 +2,10 @@ package com.ropa.app.feature.common
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
-import android.widget.ImageView
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import coil.load
+import com.ropa.app.core.util.loadProductImage
 import com.ropa.app.R
 import com.ropa.app.core.util.setEgp
 import com.ropa.app.data.local.ProductEntity
@@ -46,21 +45,7 @@ class ProductCardAdapter(
 
         fun bind(product: ProductEntity) {
             val ctx = binding.root.context
-            val imageUrl = product.imageUrls.firstOrNull()?.takeIf { it.isNotBlank() }
-            if (imageUrl != null) {
-                binding.imageProduct.setPadding(0, 0, 0, 0)
-                binding.imageProduct.scaleType = ImageView.ScaleType.CENTER_CROP
-                binding.imageProduct.load(imageUrl) {
-                    crossfade(true)
-                    placeholder(R.drawable.bg_image_placeholder)
-                    error(R.drawable.icon_tag)
-                }
-            } else {
-                val pad = ctx.resources.getDimensionPixelSize(R.dimen.space_24)
-                binding.imageProduct.setPadding(pad, pad, pad, pad)
-                binding.imageProduct.scaleType = ImageView.ScaleType.FIT_CENTER
-                binding.imageProduct.setImageResource(R.drawable.icon_tag)
-            }
+            binding.imageProduct.loadProductImage(product.imageUrls.firstOrNull { it.isNotBlank() })
             binding.textBrand.text = product.brandName.ifBlank { ctx.getString(R.string.app_name) }
             binding.textName.text = product.name
             binding.textRating.text = ctx.getString(
